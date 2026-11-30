@@ -1595,6 +1595,12 @@ export const en: Translations = {
               icon: 'Home',
             },
             {
+              label: 'In the Beginning',
+              description: 'The authentic restoration story from 19th-century stone house to modern sanctuary.',
+              href: '/house/beginning',
+              icon: 'History',
+            },
+            {
               label: 'Abstract Apartment',
               description: 'Our luxury beachfront property in Paralia Ofriniou, Greece.',
               href: '/apartments',
@@ -1648,7 +1654,7 @@ export const en: Translations = {
             },
             {
               label: 'Contact',
-              description: 'Get in touch with Kristina & Kameliya.',
+              description: 'Get in touch with Kristina & Boyan.',
               href: '/house/contact',
               icon: 'Mail',
             },
@@ -1661,7 +1667,7 @@ export const en: Translations = {
           items: [
             {
               label: 'Rates & Calendar',
-              description: '300€ weekday / 350€ weekend for the entire house.',
+              description: '310€ Nov–Mar / 360€ Apr–Oct (with pool) for the entire house.',
               href: '/house/rates',
               icon: 'DollarSign',
             },
@@ -1689,7 +1695,7 @@ export const en: Translations = {
           items: [
             {
               label: 'Contact us',
-              description: 'Reach out to Kristina & Kameliya for reservations.',
+              description: 'Reach out to Kristina & Boyan for reservations.',
               href: '/house/contact',
               icon: 'Mail',
             },
@@ -1706,7 +1712,8 @@ export const en: Translations = {
     footer: {
       tagline: 'Where modern meets tradition. An exclusive mountain retreat in Golets village with hot jacuzzi, sauna, heated pool, and private tavern.',
       address: 'Vasil Levski Str., Golets Village, Ugarchin Municipality, Lovech Province, Bulgaria',
-      kameliya: 'Kameliya Ivanova',
+      kameliya: 'Boyan Ivanov',
+      boyan: 'Boyan Ivanov',
       kristina: 'Kristina Ivanova',
     },
   },
@@ -1725,6 +1732,7 @@ export const en: Translations = {
     gettingHere: 'How to Get Here - Abstract Apartment',
     house: 'Guest House Abstract - Mountain Retreat in Golets Village',
     houseDetails: 'Rooms & Amenities - Guest House Abstract',
+    houseBeginning: 'In the Beginning - Guest House Abstract',
     houseFloorPlan: 'Floor Plan & Layout - Guest House Abstract',
     houseGallery: 'Photo Gallery - Guest House Abstract',
     houseGuide: 'Local Guide & Landmarks - Guest House Abstract',
@@ -1751,12 +1759,13 @@ export const en: Translations = {
     gettingHere: 'How to get to Abstract Apartment in Paralia Ofriniou, Greece. Directions by car from Bulgaria or by flight via Thessaloniki. Easy travel instructions for your journey.',
     house: 'Guest House Abstract in Golets Village, Bulgaria. Traditional mountain retreat with 5-person hot jacuzzi, sauna, heated pool, tavern, and fireplace. Where modern meets tradition.',
     houseDetails: 'Explore the 4 bedrooms, gathering tavern, and wellness spa at Guest House Abstract in Golets village, Bulgaria. Rented exclusively as a whole property.',
+    houseBeginning: 'The authentic restoration story of Guest House Abstract in Golets: from 19th-century Bulgarian stone architecture to a modern boutique spa sanctuary.',
     houseFloorPlan: 'View the layout and floor plan of Guest House Abstract in Golets. 4 bedrooms, 4 bathrooms, mehana with fireplace, pool, and jacuzzi grounds.',
     houseGallery: 'Photo gallery of Guest House Abstract in Golets village. Discover the exterior, garden, heated pool, winter jacuzzi, sauna, bedrooms, and tavern.',
     houseGuide: 'Local attractions near Guest House Abstract in Golets: Kavuka waterfall, Sopot dam, Iskar-Panega ecotrail, Krushuna waterfalls, Devetashka cave, and Lovech.',
-    houseRates: 'Transparent rates for renting Guest House Abstract in Golets: 300€ weekdays, 350€ weekends. Includes jacuzzi, sauna, pool, and firewood.',
+    houseRates: 'Transparent rates for renting Guest House Abstract in Golets: 310€ November–March, 360€ April–October (with heated outdoor pool). Includes jacuzzi, sauna, pool, and firewood.',
     houseReserve: 'Reserve the entire Guest House Abstract in Golets village for your group of up to 14 guests. Fast and easy booking inquiry.',
-    houseContact: 'Contact Kristina & Kameliya Ivanova for reservations at Guest House Abstract in Golets village. Phone, Viber, and email.',
+    houseContact: 'Contact Kristina & Boyan Ivanov for reservations at Guest House Abstract in Golets village. Phone (+359 88 747 8595), Viber, and email.',
     houseAbout: 'Discover the story of Guest House Abstract in Golets village. Where modern wellness meets authentic Bulgarian mountain tradition.',
     houseFaq: 'Helpful answers about check-in, heated winter jacuzzi, seasonal pool, pets, and parking at Guest House Abstract in Golets.',
     houseReviews: 'Read reviews and guest stories from stays at Guest House Abstract in Golets village, Bulgaria.',

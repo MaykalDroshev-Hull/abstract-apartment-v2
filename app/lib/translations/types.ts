@@ -824,7 +824,8 @@ export interface Translations {
     footer: {
       tagline: string;
       address: string;
-      kameliya: string;
+      kameliya?: string;
+      boyan?: string;
       kristina: string;
     };
   };
@@ -843,6 +844,7 @@ export interface Translations {
     gettingHere: string;
     house: string;
     houseDetails?: string;
+    houseBeginning?: string;
     houseFloorPlan?: string;
     houseGallery?: string;
     houseGuide?: string;
@@ -869,6 +871,7 @@ export interface Translations {
     gettingHere: string;
     house: string;
     houseDetails?: string;
+    houseBeginning?: string;
     houseFloorPlan?: string;
     houseGallery?: string;
     houseGuide?: string;

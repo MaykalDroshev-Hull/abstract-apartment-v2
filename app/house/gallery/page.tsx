@@ -259,6 +259,231 @@ const PHOTOS: PhotoItem[] = [
       en: 'Vertical interior view highlighting dark timber ceiling beams, candelabra table and wooden chest',
     },
   },
+  {
+    id: 16,
+    src: '/Images/House/house-outdoor-hot-jacuzzi-bubbles.jpg',
+    category: 'pool',
+    title: {
+      bg: 'Горещо външно хидромасажно джакузи (целогодишно)',
+      el: 'Ζεστό εξωτερικό τζακούζι υδρομασάζ (όλο τον χρόνο)',
+      en: 'Year-Round 5-Seater Outdoor Hot Jacuzzi with Hydrotherapy Jets',
+    },
+    alt: {
+      bg: 'Външно горещо джакузи с масажни дюзи на каменната тераса в Къща за гости Абстракт',
+      el: 'Εξωτερικό ζεστό τζακούζι στην πέτρινη βεράντα του Ξενώνα Abstract',
+      en: 'Outdoor hot tub jacuzzi bubbling with hydrotherapy massage jets on sun deck',
+    },
+  },
+  {
+    id: 17,
+    src: '/Images/House/house-bbq-pavilion-dining-table-14.jpg',
+    category: 'exterior',
+    title: {
+      bg: 'Покрит барбекю навес с трапезна маса за 14 гости',
+      el: 'Στεγασμένο BBQ με τραπέζι φαγητού για 14 άτομα',
+      en: 'Covered Timber BBQ Pavilion & Banquet Dining Table for 14',
+    },
+    alt: {
+      bg: 'Просторен покрит дървен навес с голяма маса за 14 души и барбекю кът в двора',
+      el: 'Στεγασμένος χώρος μπάρμπεκιου με μεγάλο ξύλινο τραπέζι για 14 άτομα',
+      en: 'Spacious covered outdoor timber barbecue pavilion with long dining table for 14 guests',
+    },
+  },
+  {
+    id: 18,
+    src: '/Images/House/house-infrared-sauna-glass-cabin.jpg',
+    category: 'interior',
+    title: {
+      bg: 'Инфрачервена сауна за пълен релакс и детокс',
+      el: 'Σάουνα υπερύθρων για χαλάρωση και αποτοξίνωση',
+      en: 'Private 3-Person Infrared Sauna with Glass Cabin',
+    },
+    alt: {
+      bg: 'Инфрачервена сауна от светло дърво със стъклена врата в СПА зоната на къщата',
+      el: 'Σάουνα υπερύθρων με γυάλινη πόρτα στον χώρο σπα του ξενώνα',
+      en: 'Modern private infrared wooden sauna cabin with glass door and digital controls',
+    },
+  },
+  {
+    id: 19,
+    src: '/Images/House/house-mehana-fireplace-woodstove-tavern.jpg',
+    category: 'hearth',
+    title: {
+      bg: 'Камина на дърва и уютна печка в механата',
+      el: 'Παραδοσιακό τζάκι και ξυλόσομπα στην ταβέρνα',
+      en: 'Traditional Mehana Fireplace, Woodstove & Warm Hearth',
+    },
+    alt: {
+      bg: 'Традиционна механа с пламтящ огън в камината, печка на дърва и каменни стени',
+      el: 'Παραδοσιακή ταβέρνα με αναμμένο τζάκι και πέτρινους τοίχους',
+      en: 'Traditional Bulgarian mehana tavern featuring blazing open fire, woodstove and stone walls',
+    },
+  },
+  {
+    id: 20,
+    src: '/Images/House/house-annex-suite-timber-trusses-bed.jpg',
+    category: 'interior',
+    title: {
+      bg: 'Модерен апартамент с видими дървени ферми и спалня',
+      el: 'Μοντέρνα σουίτα με εμφανή ξύλινα δοκάρια και διπλό κρεβάτι',
+      en: 'Contemporary Bedroom Suite with Exposed Timber Trusses',
+    },
+    alt: {
+      bg: 'Просторна спалня в новото крило с открити дървени покривни ферми и голямо двойно легло',
+      el: 'Ευρύχωρο υπνοδωμάτιο με ξύλινη στέγη και μεγάλο κρεβάτι',
+      en: 'Contemporary bedroom suite featuring soaring architectural timber trusses and queen bed',
+    },
+  },
+  {
+    id: 21,
+    src: '/Images/House/house-stone-firepit-lounge-terrace.jpg',
+    category: 'exterior',
+    title: {
+      bg: 'Каменно огнище и кът за релакс под звездите',
+      el: 'Πέτρινη εστία φωτιάς και καθιστικό κάτω από τα αστέρια',
+      en: 'Stone Firepit Lounge Terrace & Starlight Seating',
+    },
+    alt: {
+      bg: 'Каменно огнище с дървени пейки за сядане вечер край живия огън под дърветата',
+      el: 'Πέτρινο τζάκι εξωτερικού χώρου με ξύλινους πάγκους στον κήπο',
+      en: 'Outdoor circular stone firepit with wooden bench seating for cozy mountain evenings',
+    },
+  },
+  {
+    id: 22,
+    src: '/Images/House/house-steaming-jacuzzi-winter-snow-night.jpg',
+    category: 'pool',
+    title: {
+      bg: 'Парящо джакузи в снежна зимна нощ под осветения зид',
+      el: 'Ζεστό τζακούζι στο χιόνι κάτω από φωτισμένους πέτρινους τοίχους',
+      en: 'Steaming Hot Jacuzzi in Winter Snow at Night',
+    },
+    alt: {
+      bg: 'Горещо външно джакузи сред дълбок зимен сняг под нощното осветление на каменния зид',
+      el: 'Αχνιστό ζεστό τζακούζι μέσα στο χιόνι με ατμοσφαιρικό νυχτερινό φωτισμό',
+      en: 'Steaming outdoor hydrotherapy jacuzzi surrounded by winter snow under illuminated stone wall',
+    },
+  },
+  {
+    id: 23,
+    src: '/Images/House/house-annex-suite-glass-doors-courtyard.jpg',
+    category: 'interior',
+    title: {
+      bg: 'Светъл апартамент с директен излаз към двора',
+      el: 'Φωτεινή σουίτα με άμεση πρόσβαση στον κήπο',
+      en: 'Sunlit Courtyard Suite with Floor-to-Ceiling Glass',
+    },
+    alt: {
+      bg: 'Слънчев апартамент с големи остъклени врати и директна гледка към зеления двор',
+      el: 'Φωτεινό υπνοδωμάτιο με μεγάλες τζαμαρίες που βλέπουν στον κήπο',
+      en: 'Sunlit bedroom suite with expansive glass doors opening directly out to courtyard',
+    },
+  },
+  {
+    id: 24,
+    src: '/Images/House/house-bathroom-modern-ensuite-vanity.jpg',
+    category: 'interior',
+    title: {
+      bg: 'Модерна самостоятелна баня с дизайнерски шкаф и душ',
+      el: 'Μοντέρνο ιδιωτικό μπάνιο με ντους βροχής',
+      en: 'Designer En-Suite Bathroom with Vessel Vanity & Rain Shower',
+    },
+    alt: {
+      bg: 'Съвременна луксозна баня с дървен шкаф за мивка, кръгло огледало и душ кабина',
+      el: 'Σύγχρονο πολυτελές μπάνιο με ξύλινο έπιπλο νιπτήρα και καμπίνα ντους',
+      en: 'Modern designer en-suite bathroom featuring timber vanity, circular mirror and walk-in shower',
+    },
+  },
+  {
+    id: 25,
+    src: '/Images/House/house-mehana-festive-banquet-table.jpg',
+    category: 'hearth',
+    title: {
+      bg: 'Празнична трапеза за до 14 души в механата',
+      el: 'Γιορτινό τραπέζι για 14 άτομα στην ταβέρνα',
+      en: 'Festive Banquet Table for 14 Inside the Mehana',
+    },
+    alt: {
+      bg: 'Дълга трапезна маса в механата за 14 гости с дървени столове и възрожденска атмосфера',
+      el: 'Μεγάλη τραπεζαρία στην ταβέρνα έτοιμη να υποδεχθεί 14 επισκέπτες',
+      en: 'Long wooden banquet table arranged for festive family dinners inside traditional mehana',
+    },
+  },
+  {
+    id: 26,
+    src: '/Images/House/house-covered-veranda-sofa-pool-view.jpg',
+    category: 'exterior',
+    title: {
+      bg: 'Сенчест кът за отдих на чардака с поглед към басейна',
+      el: 'Σκιερό καθιστικό στη βεράντα με θέα στην πισίνα',
+      en: 'Covered Veranda Sofa Lounge Overlooking the Pool',
+    },
+    alt: {
+      bg: 'Уютен диван на покрития чардак с меки възглавници и гледка към синия басейн и двора',
+      el: 'Καναπές στη σκεπαστή βεράντα με θέα στην πισίνα και το καταπράσινο γκαζόν',
+      en: 'Cushioned sofa seating nook under shaded timber veranda framing swimming pool view',
+    },
+  },
+  {
+    id: 27,
+    src: '/Images/House/house-courtyard-winter-snow-pool-jacuzzi.jpg',
+    category: 'exterior',
+    title: {
+      bg: 'Зимна приказка: Снежен двор, покрит чардак и СПА',
+      el: 'Χειμωνιάτικο τοπίο: Χιονισμένος κήπος και σπα',
+      en: 'Winter Wonderland Courtyard Covered in Fresh Snow',
+    },
+    alt: {
+      bg: 'Целият двор и покриви на къщата, облечени в бял сняг, с парещо джакузи и чист планински въздух',
+      el: 'Ολόκληρο το κτήμα σκεπασμένο με λευκό χιόνι σε μαγευτική χειμερινή ατμόσφαιρα',
+      en: 'Full panoramic view of the courtyard and roofs enveloped in untouched winter snow',
+    },
+  },
+  {
+    id: 28,
+    src: '/Images/House/house-facade-street-stone-gate.jpg',
+    category: 'exterior',
+    title: {
+      bg: 'Автентична селска каменна порта и улица на с. Голец',
+      el: 'Παραδοσιακή πέτρινη πύλη στο χωριό Γκόλετς',
+      en: 'Historic Village Street Gate & Traditional Dry-Stone Masonry',
+    },
+    alt: {
+      bg: 'Входна каменна порта и масивна дървена ограда на тихата селска уличка в с. Голец',
+      el: 'Πέτρινη είσοδος και ξύλινη πόρτα στον ήσυχο δρόμο του χωριού Γκόλετς',
+      en: 'Historic hand-stacked stone perimeter gate and wooden doorway along quiet village road',
+    },
+  },
+  {
+    id: 29,
+    src: '/Images/House/house-bedroom-revival-suite-carved-wood.jpg',
+    category: 'interior',
+    title: {
+      bg: 'Възрожденска спалня с ръчно резбована дървена табла',
+      el: 'Παραδοσιακό υπνοδωμάτιο με ξυλόγλυπτο κρεβάτι',
+      en: 'Revival Master Bedroom with Hand-Carved Wood Headboard',
+    },
+    alt: {
+      bg: 'Автентично легло с дърворезба, меки бели завивки и тъмни дървени тавански греди',
+      el: 'Κρεβάτι με περίτεχνο ξυλόγλυπτο κεφαλάρι και παραδοσιακή διακόσμηση',
+      en: 'Master bedroom showcasing handcrafted Bulgarian folk carved wood headboard and crisp linens',
+    },
+  },
+  {
+    id: 30,
+    src: '/Images/House/house-mehana-heritage-wattle-daub-armchair.jpg',
+    category: 'hearth',
+    title: {
+      bg: 'Автентичен сектор от плет и кал с възрожденски реликви',
+      el: 'Αυθεντικός τοίχος με πηλό και παραδοσιακά αντικείμενα',
+      en: 'Preserved Wattle-and-Daub Heritage Niche with Vintage Relics',
+    },
+    alt: {
+      bg: 'Запазена част от оригиналния плет и кал с ретро кресло, тъкана черга и старинни съдове',
+      el: 'Αναπαλαιωμένος τοίχος με αυθεντικό πηλό, υφαντό χαλί και παραδοσιακή πολυθρόνα',
+      en: 'Preserved historical wattle-and-daub wall section paired with armchair and antique pottery',
+    },
+  },
 ];
 
 export default function HouseGalleryPage() {

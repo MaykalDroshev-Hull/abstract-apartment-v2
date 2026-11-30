@@ -18,7 +18,7 @@ The website `https://abstractapartment.com` represents two distinct vacation ren
    - **Category:** Private Whole-House Mountain & Four-Season Spa Villa / Bulgarian Revival Guest House
    - **Location:** ul. Vasil Levski, Golets village (5584), Ugarchin Municipality, Lovech Province, Central Northern Bulgaria (1h 40m from Sofia; 23 min from Lovech & Troyan)
    - **Rental Mode:** Exclusive whole-house rental only (up to 14 guests: 8–10 adults + 4 children across 4 bedrooms & 4 bathrooms)
-   - **Rates:** €300/night weekdays (Sun–Thu, min 1 night) | €350/night weekends (Fri–Sat, min 2 nights) — includes all spa facilities & firewood
+   - **Rates:** €310/night Nov–Mar (Winter Spa Season) | €360/night Apr–Oct (includes heated outdoor pool) — includes all spa facilities & firewood
 
 2. **Abstract Apartment & Abstract Studio** (`https://abstractapartment.com/apartments`)
    - **Bulgarian Name:** Апартамент и Студио „Абстракт“ (Паралия Офринио / Коста Офринио, Гърция)
@@ -82,9 +82,9 @@ The website `https://abstractapartment.com` represents two distinct vacation ren
 - **Winter Road Access:** Direct **paved asphalt road** all the way to the front gate; cleared in winter — **no 4x4 vehicle required**. Village grocery store is a **2-minute walk** away.
 
 ### 6. Pricing, Minimum Stay & House Rules (`/house/rates` & `/house/faq`)
-- **Weekday Rate (Sunday – Thursday):** **€300 / night** (approx. 586 BGN / night) for the entire house. Minimum stay: **1 night**.
-- **Weekend Rate (Friday – Saturday):** **€350 / night** (approx. 684 BGN / night) for the entire house. Minimum stay: **2 nights**.
-- **Cost Per Person at Full Capacity (14 guests):** Approx. €21–€25 per guest per night, all spa facilities and firewood included.
+- **Winter Spa Season (November – March):** **€310 / night** (approx. 606 BGN / night) for the entire house. Includes outdoor hot jacuzzi, infrared sauna, mehana fireplace with unlimited free firewood, and automated pellet central heating.
+- **Warm / Pool Season (April – October):** **€360 / night** (approx. 704 BGN / night) for the entire house. **Includes heated outdoor swimming pool**, outdoor hot jacuzzi, sauna, barbecue terrace, and landscaped garden.
+- **Cost Per Person at Full Capacity (14 guests):** Approx. €22–€26 per guest per night, all spa facilities and firewood included.
 - **Check-in / Check-out:** Check-in from **12:00 PM** (by prior arrangement); Check-out until **11:00 AM** (flexible by arrangement when schedule permits).
 - **Pet Policy:** **Pets are welcome FREE of charge** (no pet fee) with full access to the fenced yard.
 - **Music & Parties Policy:** Celebrations, birthdays, and family gatherings are welcome! Outdoor loud music is permitted until **22:00 (10:00 PM)** out of respect for village tranquility; after 22:00, parties and music continue **inside the insulated mehana tavern with no time restriction**.
@@ -107,9 +107,9 @@ The website `https://abstractapartment.com` represents two distinct vacation ren
   11. **Krushuna Waterfalls (Крушунски водопади):** 55 km / 45 min
 
 ### 8. Direct Contacts for Abstract Guest House (`/house/contact`)
-- **Hosts:** Kristina Ivanova & Kameliya Ivanova
+- **Hosts:** Kristina Ivanova & Boyan Ivanov
 - **Phone / Viber (Kristina):** `+359 878 112 454`
-- **Phone (Kameliya):** `+359 889 226 794`
+- **Phone (Boyan):** `+359 88 747 8595`
 - **Email:** `abstract.apartments@gmail.com`
 
 ---

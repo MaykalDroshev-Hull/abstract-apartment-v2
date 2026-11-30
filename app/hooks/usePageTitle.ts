@@ -53,6 +53,7 @@ export function usePageTitle() {
       '/getting-here': 'gettingHere',
       '/house': 'house',
       '/house/about': 'houseAbout',
+      '/house/beginning': 'houseBeginning',
       '/house/contact': 'houseContact',
       '/house/details': 'houseDetails',
       '/house/faq': 'houseFaq',
