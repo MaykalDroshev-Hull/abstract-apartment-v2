@@ -29,51 +29,51 @@ import {
 
 export default function HouseRatesPage() {
   const { language } = useLanguage();
-  const [weekdayNights, setWeekdayNights] = useState(2);
-  const [weekendNights, setWeekendNights] = useState(1);
+  const [lowSeasonNights, setLowSeasonNights] = useState(2);
+  const [highSeasonNights, setHighSeasonNights] = useState(1);
 
-  const WEEKDAY_PRICE = 300; // EUR
-  const WEEKEND_PRICE = 350; // EUR
+  const LOW_SEASON_PRICE = 310; // EUR (Ноември – Март)
+  const HIGH_SEASON_PRICE = 360; // EUR (Април – Октомври - включва отопляем басейн)
   const EUR_TO_BGN = 1.95583;
 
-  const totalNights = weekdayNights + weekendNights;
-  const totalPriceEur = weekdayNights * WEEKDAY_PRICE + weekendNights * WEEKEND_PRICE;
+  const totalNights = lowSeasonNights + highSeasonNights;
+  const totalPriceEur = lowSeasonNights * LOW_SEASON_PRICE + highSeasonNights * HIGH_SEASON_PRICE;
   const totalPriceBgn = Math.round(totalPriceEur * EUR_TO_BGN);
   const perPersonPerNightEur = totalNights > 0 ? Math.round(totalPriceEur / totalNights / 14) : 0;
 
   const content = {
     bg: {
-      eyebrow: 'ПРОЗРАЧНИ ЦЕНИ И УСЛОВИЯ',
+      eyebrow: 'ПРОЗРАЧНИ ЦЕНИ И СЕЗОНИ',
       title: 'Колко струва наемането на къщата? Цени за цялата къща',
       subtitle: 'Самостоятелно наемане за до 14 гости — СПА зоната, отоплението и дървата са включени.',
-      weekdayTitle: 'Делничен пакет',
-      weekdayDays: 'Неделя – Четвъртък',
-      weekdayPrice: '300 €',
+      weekdayTitle: 'Зимен & СПА сезон',
+      weekdayDays: 'Ноември – Март',
+      weekdayPrice: '310 €',
       perNightShort: '/ вечер',
-      weekdayBgn: 'ок. 586 лв. / вечер',
-      weekdayMin: 'Мин. 1 нощувка',
+      weekdayBgn: 'ок. 606 лв. / вечер',
+      weekdayMin: 'СПА & Камина',
       weekdayBullets: [
         'Цялата къща за до 14 гости',
-        'Горещо джакузи, сауна и дърва в цената',
-        'Гъвкаво за 1+ делнични нощувки',
+        'Горещо външно джакузи (5 места) и сауна',
+        'Камина в механата с безплатни дърва & парно',
       ],
-      weekdayCta: 'Резервирай делник',
-      mostPopular: 'Най-популярен',
-      weekendTitle: 'Уикенд пакет',
-      weekendDays: 'Петък – Събота',
-      weekendPrice: '350 €',
-      weekendBgn: 'ок. 684 лв. / вечер',
-      weekendMin: 'Мин. 2 нощувки',
+      weekdayCta: 'Резервирай зимен престой',
+      mostPopular: 'Включва отопляем басейн',
+      weekendTitle: 'Летен сезон с отопляем басейн',
+      weekendDays: 'Април – Октомври',
+      weekendPrice: '360 €',
+      weekendBgn: 'ок. 704 лв. / вечер',
+      weekendMin: 'Басейн & Барбекю',
       weekendBullets: [
-        'Цялата къща за до 14 гости',
-        'Джакузи, сауна, механа и барбекю',
-        'Пакет петък + събота (2 нощувки)',
+        'Включва ползване на открития отопляем басейн',
+        'Джакузи, сауна, голям навес с BBQ и двор',
+        'Шезлонги и лятна кухня сред природата',
       ],
-      weekendCta: 'Резервирай уикенд',
+      weekendCta: 'Резервирай летен престой',
       calculatorTitle: 'Калкулатор за престоя',
-      calculatorSubtitle: 'Плъзнете за точна сума за цялата компания.',
-      weekdayLabel: 'Делнични нощувки (Неделя – Четвъртък):',
-      weekendLabel: 'Уикенд нощувки (Петък – Събота):',
+      calculatorSubtitle: 'Плъзнете нощувките за точна сума за цялата компания според сезона.',
+      weekdayLabel: 'Нощувки Ноември – Март (310 € / вечер):',
+      weekendLabel: 'Нощувки Април – Октомври с басейн (360 € / вечер):',
       totalEstimated: 'Ориентировъчна обща сума:',
       formatBgnSummary: (bgn: number, nights: number) =>
         `(${bgn} лв. за ${nights} ${nights === 1 ? 'нощувка' : 'нощувки'})`,
@@ -104,40 +104,40 @@ export default function HouseRatesPage() {
       bottomCtaTitle: 'Планирате ли специален повод или събиране?',
       bottomCtaSubtitle: 'Свържете се директно с домакините за бързо потвърждение.',
       ctaReserve: 'Резервирайте дати',
-      ctaContact: 'Контакт с домакините',
+      ctaContact: 'Свържете се с Кристина и Боян',
     },
     el: {
-      eyebrow: 'ΔΙΑΦΑΝΕΙΣ ΤΙΜΕΣ ΚΑΙ ΟΡΟΙ',
+      eyebrow: 'ΔΙΑΦΑΝΕΙΣ ΤΙΜΕΣ ΚΑΙ ΣΕΖΟΝ',
       title: 'Πόσο κοστίζει η ενοικίαση του σπιτιού; Τιμές ολόκληρου του ξενώνα',
       subtitle: 'Αποκλειστική χρήση έως 14 άτομα — σπα, θέρμανση και καυσόξυλα περιλαμβάνονται.',
-      weekdayTitle: 'Καθημερινές',
-      weekdayDays: 'Κυριακή – Πέμπτη',
-      weekdayPrice: '300 €',
+      weekdayTitle: 'Χειμερινό πακέτο Spa',
+      weekdayDays: 'Νοέμβριος – Μάρτιος',
+      weekdayPrice: '310 €',
       perNightShort: '/ νύχτα',
-      weekdayBgn: 'περ. 586 BGN / νύχτα',
-      weekdayMin: 'Ελάχιστο 1 νύχτα',
+      weekdayBgn: 'περ. 606 BGN / νύχτα',
+      weekdayMin: 'Σπα & Τζάκι',
       weekdayBullets: [
         'Ολόκληρο το σπίτι έως 14 άτομα',
-        'Τζακούζι, σάουνα & ξύλα στην τιμή',
-        'Από 1 διανυκτέρευση τις καθημερινές',
+        'Ζεστό εξωτερικό τζακούζι (5 θέσεων) & σάουνα',
+        'Τζάκι στην ταβέρνα με δωρεάν ξύλα & θέρμανση',
       ],
-      weekdayCta: 'Κράτηση καθημερινών',
-      mostPopular: 'Δημοφιλέστερο',
-      weekendTitle: 'Σαββατοκύριακο',
-      weekendDays: 'Παρασκευή – Σάββατο',
-      weekendPrice: '350 €',
-      weekendBgn: 'περ. 684 BGN / νύχτα',
-      weekendMin: 'Ελάχιστο 2 νύχτες',
+      weekdayCta: 'Κράτηση χειμερινής διαμονής',
+      mostPopular: 'Περιλαμβάνει θερμαινόμενη πισίνα',
+      weekendTitle: 'Καλοκαιρινό πακέτο με πισίνα',
+      weekendDays: 'Απρίλιος – Οκτώβριος',
+      weekendPrice: '360 €',
+      weekendBgn: 'περ. 704 BGN / νύχτα',
+      weekendMin: 'Πισίνα & BBQ',
       weekendBullets: [
-        'Ολόκληρο το σπίτι έως 14 άτομα',
-        'Τζακούζι, σάουνα, ταβέρνα & BBQ',
-        'Πακέτο Παρασκευή + Σάββατο (2 νύχτες)',
+        'Περιλαμβάνει χρήση της θερμαινόμενης εξωτερικής πισίνας',
+        'Τζακούζι, σάουνα, μεγάλο στεγασμένο BBQ & κήπος',
+        'Ξαπλώστρες και καλοκαιρινή κουζίνα στη φύση',
       ],
-      weekendCta: 'Κράτηση Σαββατοκύριακου',
+      weekendCta: 'Κράτηση καλοκαιρινής διαμονής',
       calculatorTitle: 'Υπολογισμός κόστους',
-      calculatorSubtitle: 'Επιλέξτε διανυκτερεύσεις για άμεσο υπολογισμό.',
-      weekdayLabel: 'Καθημερινές νύχτες (Κυρ – Πεμ):',
-      weekendLabel: 'Νύχτες Σαββατοκύριακου (Παρ – Σαβ):',
+      calculatorSubtitle: 'Επιλέξτε διανυκτερεύσεις ανά εποχή για άμεσο υπολογισμό.',
+      weekdayLabel: 'Διανυκτερεύσεις Νοέμβριος – Μάρτιος (310 € / νύχτα):',
+      weekendLabel: 'Διανυκτερεύσεις Απρίλιος – Οκτώβριος με πισίνα (360 € / νύχτα):',
       totalEstimated: 'Συνολικό εκτιμώμενο κόστος:',
       formatBgnSummary: (bgn: number, nights: number) =>
         `(~${bgn} BGN για ${nights} ${nights === 1 ? 'νύχτα' : 'νύχτες'})`,
@@ -168,40 +168,40 @@ export default function HouseRatesPage() {
       bottomCtaTitle: 'Σχεδιάζετε ειδική περίσταση ή γιορτή;',
       bottomCtaSubtitle: 'Επικοινωνήστε απευθείας με τους οικοδεσπότες μας.',
       ctaReserve: 'Κάντε κράτηση',
-      ctaContact: 'Επικοινωνία',
+      ctaContact: 'Επικοινωνία με Κριστίνα & Μπογιάν',
     },
     en: {
-      eyebrow: 'TRANSPARENT RATES & TERMS',
+      eyebrow: 'TRANSPARENT SEASONAL RATES',
       title: 'What Are the Rental Rates? Whole-House Rental Pricing',
       subtitle: 'Exclusive private estate for up to 14 guests — all spa facilities, heating, and firewood included.',
-      weekdayTitle: 'Weekday Rate',
-      weekdayDays: 'Sunday – Thursday',
-      weekdayPrice: '300 €',
+      weekdayTitle: 'Winter & Spa Season',
+      weekdayDays: 'November – March',
+      weekdayPrice: '310 €',
       perNightShort: '/ night',
-      weekdayBgn: 'approx. 586 BGN / night',
-      weekdayMin: '1-night min',
+      weekdayBgn: 'approx. 606 BGN / night',
+      weekdayMin: 'Spa & Fireplace',
       weekdayBullets: [
         'Entire estate for up to 14 guests',
-        'Hot jacuzzi, sauna & firewood included',
-        'Flexible 1+ night midweek stays',
+        'Outdoor hot jacuzzi (5 seats) & infrared sauna',
+        'Fireside mehana tavern with free firewood & heating',
       ],
-      weekdayCta: 'Book Weekday Stay',
-      mostPopular: 'Most Popular',
-      weekendTitle: 'Weekend Rate',
-      weekendDays: 'Friday – Saturday',
-      weekendPrice: '350 €',
-      weekendBgn: 'approx. 684 BGN / night',
-      weekendMin: '2-night min',
+      weekdayCta: 'Book Winter Stay',
+      mostPopular: 'Includes Heated Pool',
+      weekendTitle: 'Summer Season with Heated Pool',
+      weekendDays: 'April – October',
+      weekendPrice: '360 €',
+      weekendBgn: 'approx. 704 BGN / night',
+      weekendMin: 'Pool & Barbecue',
       weekendBullets: [
-        'Entire estate for up to 14 guests',
-        'Hot jacuzzi, sauna, tavern & BBQ',
-        'Friday + Saturday weekend package',
+        'Full access to the heated outdoor swimming pool',
+        'Hot jacuzzi, sauna, covered BBQ pavilion & lawn',
+        'Sun loungers and outdoor summer kitchen in nature',
       ],
-      weekendCta: 'Book Weekend Stay',
+      weekendCta: 'Book Summer Stay',
       calculatorTitle: 'Quick Price Calculator',
-      calculatorSubtitle: 'Slide weekday and weekend nights for an instant total.',
-      weekdayLabel: 'Weekday nights (Sun – Thu):',
-      weekendLabel: 'Weekend nights (Fri – Sat):',
+      calculatorSubtitle: 'Slide seasonal nights for an instant total for your group.',
+      weekdayLabel: 'Nights November – March (310 € / night):',
+      weekendLabel: 'Nights April – October with pool (360 € / night):',
       totalEstimated: 'Estimated Total Stay Cost:',
       formatBgnSummary: (bgn: number, nights: number) =>
         `(~${bgn} BGN for ${nights} ${nights === 1 ? 'night' : 'nights'})`,
@@ -232,7 +232,7 @@ export default function HouseRatesPage() {
       bottomCtaTitle: 'Planning a Celebration, Gathering, or Retreat?',
       bottomCtaSubtitle: 'Speak directly with our hosts for fast confirmation.',
       ctaReserve: 'Book Your Stay',
-      ctaContact: 'Speak with Kristina & Kameliya',
+      ctaContact: 'Speak with Kristina & Boyan',
     },
   };
 
@@ -270,286 +270,286 @@ export default function HouseRatesPage() {
 
         {/* Pricing Cards */}
         <section aria-label={t.title} className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto mb-12">
-                    {/* Weekday Card */}
-                    <div className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-7 sm:p-8 shadow-xs flex flex-col justify-between hover:border-[#5B7A3A]/40 transition-colors">
-                      <div>
-                        <div className="flex items-center justify-between mb-4">
-                          <span className="text-xs font-semibold text-zinc-700 bg-zinc-200/70 px-2.5 py-1 rounded-lg">
-                            {t.weekdayDays}
-                          </span>
-                          <span className="text-xs font-semibold text-emerald-800 bg-emerald-100/70 px-2.5 py-1 rounded-lg border border-emerald-200/60">
-                            {t.weekdayMin}
-                          </span>
-                        </div>
-                        <h2 className="text-2xl font-serif font-bold text-zinc-900 text-balance mb-2">
-                          {t.weekdayTitle}
-                        </h2>
-                        <div className="flex items-baseline gap-2 mb-1">
-                          <span className="text-4xl sm:text-5xl font-serif font-extrabold text-[#5B7A3A] tabular-nums">
-                            {t.weekdayPrice}
-                          </span>
-                          <span className="text-zinc-600 text-sm">{t.perNightShort}</span>
-                        </div>
-                        <p className="text-xs text-zinc-600 font-medium tabular-nums mb-5">
-                          {t.weekdayBgn}
-                        </p>
-
-                    <ul className="space-y-2.5 text-sm text-zinc-700">
-                      {t.weekdayBullets.map((b, i) => (
-                        <li key={i} className="flex items-center gap-2.5">
-                          {i === 0 && <Users className="w-4 h-4 text-[#5B7A3A] shrink-0" aria-hidden="true" />}
-                          {i === 1 && <JacuzziIcon className="w-4 h-4 text-[#5B7A3A] shrink-0" />}
-                          {i === 2 && <Calendar className="w-4 h-4 text-[#5B7A3A] shrink-0" aria-hidden="true" />}
-                          <span>{b}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div className="mt-7 pt-5 border-t border-zinc-200/80">
-                    <Link
-                      href="/house/reserve"
-                      className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-zinc-900 text-white font-medium text-sm hover:bg-zinc-800 active:scale-[0.98] transition-all"
-                    >
-                      <span>{t.weekdayCta}</span>
-                      <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                    </Link>
-                  </div>
-                </div>
-
-                    {/* Weekend Card */}
-                    <div className="bg-white/90 backdrop-blur-xs rounded-2xl border-2 border-[#5B7A3A] p-7 sm:p-8 shadow-xs flex flex-col justify-between relative">
-                      <div className="absolute -top-3 right-6 bg-[#5B7A3A] text-white text-xs font-bold px-3 py-1 rounded-lg uppercase tracking-wider shadow-xs">
-                        {t.mostPopular}
-                      </div>
-                      <div>
-                        <div className="flex items-center justify-between mb-4">
-                          <span className="text-xs font-semibold text-[#5B7A3A] bg-[#5B7A3A]/10 px-2.5 py-1 rounded-lg">
-                            {t.weekendDays}
-                          </span>
-                          <span className="text-xs font-semibold text-amber-800 bg-amber-100/70 px-2.5 py-1 rounded-lg border border-amber-200/60">
-                            {t.weekendMin}
-                          </span>
-                        </div>
-                        <h2 className="text-2xl font-serif font-bold text-zinc-900 text-balance mb-2">
-                          {t.weekendTitle}
-                        </h2>
-                        <div className="flex items-baseline gap-2 mb-1">
-                          <span className="text-4xl sm:text-5xl font-serif font-extrabold text-zinc-900 tabular-nums">
-                            {t.weekendPrice}
-                          </span>
-                          <span className="text-zinc-600 text-sm">{t.perNightShort}</span>
-                        </div>
-                        <p className="text-xs text-zinc-600 font-medium tabular-nums mb-5">
-                          {t.weekendBgn}
-                        </p>
-
-                  <ul className="space-y-2.5 text-sm text-zinc-700">
-                    {t.weekendBullets.map((b, i) => (
-                      <li key={i} className="flex items-center gap-2.5">
-                        {i === 0 && <Users className="w-4 h-4 text-[#5B7A3A] shrink-0" aria-hidden="true" />}
-                        {i === 1 && <JacuzziIcon className="w-4 h-4 text-[#5B7A3A] shrink-0" />}
-                        {i === 2 && <Calendar className="w-4 h-4 text-[#5B7A3A] shrink-0" aria-hidden="true" />}
-                        <span>{b}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="mt-7 pt-5 border-t border-zinc-200/80">
-                  <Link
-                    href="/house/reserve"
-                    className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-[#5B7A3A] text-white font-medium text-sm hover:bg-[#4d6831] active:scale-[0.98] transition-all shadow-xs"
-                  >
-                    <span>{t.weekendCta}</span>
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </Link>
-                </div>
+          {/* Weekday Card */}
+          <div className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-7 sm:p-8 shadow-xs flex flex-col justify-between hover:border-[#5B7A3A]/40 transition-colors">
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <span className="text-xs font-semibold text-zinc-700 bg-zinc-200/70 px-2.5 py-1 rounded-lg">
+                  {t.weekdayDays}
+                </span>
+                <span className="text-xs font-semibold text-emerald-800 bg-emerald-100/70 px-2.5 py-1 rounded-lg border border-emerald-200/60">
+                  {t.weekdayMin}
+                </span>
               </div>
-            </section>
+              <h2 className="text-2xl font-serif font-bold text-zinc-900 text-balance mb-2">
+                {t.weekdayTitle}
+              </h2>
+              <div className="flex items-baseline gap-2 mb-1">
+                <span className="text-4xl sm:text-5xl font-serif font-extrabold text-[#5B7A3A] tabular-nums">
+                  {t.weekdayPrice}
+                </span>
+                <span className="text-zinc-600 text-sm">{t.perNightShort}</span>
+              </div>
+              <p className="text-xs text-zinc-600 font-medium tabular-nums mb-5">
+                {t.weekdayBgn}
+              </p>
 
-            {/* Live Estimator Calculator */}
-            <section aria-label={t.calculatorTitle} className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-10 max-w-4xl mx-auto shadow-xs mb-12">
-                <div className="flex items-center gap-3 mb-2">
-                  <div className="w-10 h-10 rounded-xl bg-[#5B7A3A]/10 text-[#5B7A3A] flex items-center justify-center shrink-0">
-                    <Calculator className="w-5 h-5" aria-hidden="true" />
-                  </div>
-                  <div>
-                    <h2 className="text-xl sm:text-2xl font-serif font-bold text-zinc-900 text-balance">
-                      {t.calculatorTitle}
-                    </h2>
-                    <p className="text-xs sm:text-sm text-zinc-600 text-pretty">{t.calculatorSubtitle}</p>
-                  </div>
-                </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 my-6">
-                    <div className="bg-zinc-100/70 p-4 sm:p-5 rounded-xl border border-zinc-200/80">
-                      <label htmlFor="house-weekday-nights" className="block text-sm font-semibold text-zinc-800 mb-2">
-                        {t.weekdayLabel}
-                      </label>
-                      <div className="flex items-center gap-3">
-                        <input
-                          id="house-weekday-nights"
-                          type="range"
-                          min="0"
-                          max="5"
-                          value={weekdayNights}
-                          aria-valuetext={`${weekdayNights}`}
-                          onChange={(e) => setWeekdayNights(parseInt(e.target.value, 10))}
-                          className="w-full accent-[#5B7A3A] cursor-pointer"
-                        />
-                        <span className="font-bold text-lg text-zinc-900 w-8 text-center tabular-nums">{weekdayNights}</span>
-                      </div>
-                    </div>
-
-                  <div className="bg-zinc-100/70 p-4 sm:p-5 rounded-xl border border-zinc-200/80">
-                    <label htmlFor="house-weekend-nights" className="block text-sm font-semibold text-zinc-800 mb-2">
-                      {t.weekendLabel}
-                    </label>
-                    <div className="flex items-center gap-3">
-                      <input
-                        id="house-weekend-nights"
-                        type="range"
-                        min="0"
-                        max="2"
-                        value={weekendNights}
-                        aria-valuetext={`${weekendNights}`}
-                        onChange={(e) => setWeekendNights(parseInt(e.target.value, 10))}
-                        className="w-full accent-[#5B7A3A] cursor-pointer"
-                      />
-                      <span className="font-bold text-lg text-zinc-900 w-8 text-center tabular-nums">{weekendNights}</span>
-                    </div>
-                  </div>
-                </div>
-
-              <div
-                aria-live="polite"
-                className="p-5 sm:p-6 rounded-xl bg-[#5B7A3A]/10 border border-[#5B7A3A]/25 flex flex-col sm:flex-row items-center justify-between gap-4"
+              <ul className="space-y-2.5 text-sm text-zinc-700">
+                {t.weekdayBullets.map((b, i) => (
+                  <li key={i} className="flex items-center gap-2.5">
+                    {i === 0 && <Users className="w-4 h-4 text-[#5B7A3A] shrink-0" aria-hidden="true" />}
+                    {i === 1 && <JacuzziIcon className="w-4 h-4 text-[#5B7A3A] shrink-0" />}
+                    {i === 2 && <Calendar className="w-4 h-4 text-[#5B7A3A] shrink-0" aria-hidden="true" />}
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="mt-7 pt-5 border-t border-zinc-200/80">
+              <Link
+                href="/house/reserve"
+                className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-zinc-900 text-white font-medium text-sm hover:bg-zinc-800 active:scale-[0.98] transition-all"
               >
-                <div>
-                  <p className="text-xs uppercase tracking-wider font-semibold text-[#5B7A3A] mb-1">
-                    {t.totalEstimated}
-                  </p>
-                  <div className="flex items-baseline gap-2">
-                    <span className="text-3xl sm:text-4xl font-serif font-extrabold text-zinc-900 tabular-nums">
-                      {totalPriceEur} €
-                    </span>
-                    <span className="text-sm text-zinc-700 font-medium tabular-nums">
-                      {t.formatBgnSummary(totalPriceBgn, totalNights)}
-                    </span>
-                  </div>
-                  <p className="text-xs text-zinc-600 mt-1">
-                    {t.perPersonText}{' '}
-                    <span className="font-bold text-[#5B7A3A] tabular-nums">~{perPersonPerNightEur} €</span> {t.perNight}
-                  </p>
-                </div>
-                <Link
-                  href={`/house/reserve?weekdays=${weekdayNights}&weekends=${weekendNights}`}
-                  className="px-6 py-3 rounded-xl bg-[#5B7A3A] text-white font-medium text-sm hover:bg-[#4d6831] active:scale-[0.98] transition-all whitespace-nowrap shadow-xs"
-                >
-                  {t.continueWithConfig}
-                </Link>
-              </div>
-            </section>
-
-            {/* Included Free in Price - 5x2 Visual Icon Tile Grid */}
-            <section aria-label={t.includedTitle} className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-10 max-w-5xl mx-auto shadow-xs mb-12">
-                <div className="text-center mb-7">
-                  <p className="text-xs font-bold tracking-widest uppercase text-[#5B7A3A] mb-1.5">
-                    {t.includedBadge}
-                  </p>
-                  <h2 className="text-2xl sm:text-3xl font-serif font-bold text-zinc-900 text-balance">
-                    {t.includedTitle}
-                  </h2>
-                </div>
-
-              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
-                {t.includedTiles.map((tile, idx) => {
-                  const Icon = includedIcons[idx] || Check;
-                  return (
-                    <div
-                      key={idx}
-                      className="p-4 rounded-xl border border-zinc-200/80 bg-white/70 flex flex-col items-center text-center"
-                    >
-                      <div className="w-10 h-10 rounded-xl bg-[#5B7A3A]/10 text-[#5B7A3A] flex items-center justify-center mb-2.5 shrink-0">
-                        <Icon className="w-5 h-5" />
-                      </div>
-                      <p className="text-sm font-bold text-zinc-900 leading-tight">{tile.title}</p>
-                      <p className="text-xs text-zinc-600 mt-0.5">{tile.tag}</p>
-                    </div>
-                  );
-                })}
-              </div>
-            </section>
-
-            {/* House Policies - 4 Big-Value Rule Cards */}
-            <section aria-label={t.policiesTitle} className="max-w-5xl mx-auto mb-12">
-                    <h2 className="text-2xl sm:text-3xl font-serif font-bold text-zinc-900 text-center text-balance mb-7">
-                      {t.policiesTitle}
-                    </h2>
-                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-                      {t.policies.map((pol, idx) => {
-                        const Icon = policyIcons[idx] || Clock;
-                        return (
-                          <div
-                            key={idx}
-                            className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-5 shadow-xs text-center flex flex-col items-center"
-                          >
-                            <div className="w-9 h-9 rounded-xl bg-[#5B7A3A]/10 text-[#5B7A3A] flex items-center justify-center mb-2.5 shrink-0">
-                              <Icon className="w-4 h-4" aria-hidden="true" />
-                            </div>
-                            <p className="text-2xl sm:text-3xl font-serif font-extrabold text-[#3D2B1F] mb-1 tabular-nums">
-                              {pol.value}
-                            </p>
-                            <h3 className="font-bold text-zinc-900 text-xs sm:text-sm leading-tight text-balance">
-                              {pol.title}
-                            </h3>
-                            <p className="text-xs text-zinc-600 mt-1">{pol.tag}</p>
-                          </div>
-                        );
-                      })}
-              </div>
-            </section>
-
-            {/* Atmospheric Bottom CTA Banner */}
-            <section aria-label={t.bottomCtaTitle} className="relative rounded-2xl overflow-hidden border border-zinc-900/10 shadow-xs max-w-4xl mx-auto">
-              <div className="absolute inset-0">
-                <Image
-                  src="/Images/House/courtyard-pool-dusk-wide.jpg"
-                  alt={t.bottomCtaTitle}
-                  fill
-                  className="object-cover object-center"
-                  sizes="(max-width: 1024px) 100vw, 896px"
-                />
-              </div>
-              <div
-                className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/75 to-black/60"
-                aria-hidden="true"
-              />
-              <div className="relative z-10 px-6 py-12 sm:px-10 sm:py-14 text-center max-w-2xl mx-auto text-white">
-                <h2 className="text-2xl sm:text-3xl font-serif font-bold text-white mb-2 text-balance drop-shadow-xs">
-                  {t.bottomCtaTitle}
-                </h2>
-                <p className="text-white/85 text-sm sm:text-base max-w-lg mx-auto mb-6 text-pretty drop-shadow-xs">
-                  {t.bottomCtaSubtitle}
-                </p>
-                <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5">
-                  <Link
-                    href="/house/reserve"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-[#5B7A3A] text-white font-semibold text-sm hover:bg-[#4d6831] active:scale-[0.98] transition-all shadow-xs"
-                  >
-                    <span>{t.ctaReserve}</span>
-                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                  </Link>
-                  <Link
-                    href="/house/contact"
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl border border-white/30 bg-white/10 backdrop-blur-xs text-white font-semibold text-sm hover:bg-white/20 active:scale-[0.98] transition-all"
-                  >
-                    <PhoneCall className="w-4 h-4" aria-hidden="true" />
-                    <span>{t.ctaContact}</span>
-                  </Link>
-                </div>
-              </div>
-            </section>
+                <span>{t.weekdayCta}</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+            </div>
           </div>
-        </main>
+
+          {/* Weekend Card */}
+          <div className="bg-white/90 backdrop-blur-xs rounded-2xl border-2 border-[#5B7A3A] p-7 sm:p-8 shadow-xs flex flex-col justify-between relative">
+            <div className="absolute -top-3 right-6 bg-[#5B7A3A] text-white text-xs font-bold px-3 py-1 rounded-lg uppercase tracking-wider shadow-xs">
+              {t.mostPopular}
+            </div>
+            <div>
+              <div className="flex items-center justify-between mb-4">
+                <span className="text-xs font-semibold text-[#5B7A3A] bg-[#5B7A3A]/10 px-2.5 py-1 rounded-lg">
+                  {t.weekendDays}
+                </span>
+                <span className="text-xs font-semibold text-amber-800 bg-amber-100/70 px-2.5 py-1 rounded-lg border border-amber-200/60">
+                  {t.weekendMin}
+                </span>
+              </div>
+              <h2 className="text-2xl font-serif font-bold text-zinc-900 text-balance mb-2">
+                {t.weekendTitle}
+              </h2>
+              <div className="flex items-baseline gap-2 mb-1">
+                <span className="text-4xl sm:text-5xl font-serif font-extrabold text-zinc-900 tabular-nums">
+                  {t.weekendPrice}
+                </span>
+                <span className="text-zinc-600 text-sm">{t.perNightShort}</span>
+              </div>
+              <p className="text-xs text-zinc-600 font-medium tabular-nums mb-5">
+                {t.weekendBgn}
+              </p>
+
+              <ul className="space-y-2.5 text-sm text-zinc-700">
+                {t.weekendBullets.map((b, i) => (
+                  <li key={i} className="flex items-center gap-2.5">
+                    {i === 0 && <Users className="w-4 h-4 text-[#5B7A3A] shrink-0" aria-hidden="true" />}
+                    {i === 1 && <JacuzziIcon className="w-4 h-4 text-[#5B7A3A] shrink-0" />}
+                    {i === 2 && <Calendar className="w-4 h-4 text-[#5B7A3A] shrink-0" aria-hidden="true" />}
+                    <span>{b}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <div className="mt-7 pt-5 border-t border-zinc-200/80">
+              <Link
+                href="/house/reserve"
+                className="w-full inline-flex items-center justify-center gap-2 py-3.5 rounded-xl bg-[#5B7A3A] text-white font-medium text-sm hover:bg-[#4d6831] active:scale-[0.98] transition-all shadow-xs"
+              >
+                <span>{t.weekendCta}</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* Live Estimator Calculator */}
+        <section aria-label={t.calculatorTitle} className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-10 max-w-4xl mx-auto shadow-xs mb-12">
+          <div className="flex items-center gap-3 mb-2">
+            <div className="w-10 h-10 rounded-xl bg-[#5B7A3A]/10 text-[#5B7A3A] flex items-center justify-center shrink-0">
+              <Calculator className="w-5 h-5" aria-hidden="true" />
+            </div>
+            <div>
+              <h2 className="text-xl sm:text-2xl font-serif font-bold text-zinc-900 text-balance">
+                {t.calculatorTitle}
+              </h2>
+              <p className="text-xs sm:text-sm text-zinc-600 text-pretty">{t.calculatorSubtitle}</p>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 my-6">
+            <div className="bg-zinc-100/70 p-4 sm:p-5 rounded-xl border border-zinc-200/80">
+                <label htmlFor="house-low-season-nights" className="block text-sm font-semibold text-zinc-800 mb-2">
+                  {t.weekdayLabel}
+                </label>
+                <div className="flex items-center gap-3">
+                  <input
+                    id="house-low-season-nights"
+                    type="range"
+                    min="0"
+                    max="7"
+                    value={lowSeasonNights}
+                    aria-valuetext={`${lowSeasonNights}`}
+                    onChange={(e) => setLowSeasonNights(parseInt(e.target.value, 10))}
+                    className="w-full accent-[#5B7A3A] cursor-pointer"
+                  />
+                  <span className="font-bold text-lg text-zinc-900 w-8 text-center tabular-nums">{lowSeasonNights}</span>
+                </div>
+            </div>
+
+            <div className="bg-zinc-100/70 p-4 sm:p-5 rounded-xl border border-zinc-200/80">
+                <label htmlFor="house-high-season-nights" className="block text-sm font-semibold text-zinc-800 mb-2">
+                  {t.weekendLabel}
+                </label>
+                <div className="flex items-center gap-3">
+                  <input
+                    id="house-high-season-nights"
+                    type="range"
+                    min="0"
+                    max="7"
+                    value={highSeasonNights}
+                    aria-valuetext={`${highSeasonNights}`}
+                    onChange={(e) => setHighSeasonNights(parseInt(e.target.value, 10))}
+                    className="w-full accent-[#5B7A3A] cursor-pointer"
+                  />
+                  <span className="font-bold text-lg text-zinc-900 w-8 text-center tabular-nums">{highSeasonNights}</span>
+                </div>
+            </div>
+          </div>
+
+          <div
+            aria-live="polite"
+            className="p-5 sm:p-6 rounded-xl bg-[#5B7A3A]/10 border border-[#5B7A3A]/25 flex flex-col sm:flex-row items-center justify-between gap-4"
+          >
+            <div>
+              <p className="text-xs uppercase tracking-wider font-semibold text-[#5B7A3A] mb-1">
+                {t.totalEstimated}
+              </p>
+              <div className="flex items-baseline gap-2">
+                <span className="text-3xl sm:text-4xl font-serif font-extrabold text-zinc-900 tabular-nums">
+                  {totalPriceEur} €
+                </span>
+                <span className="text-sm text-zinc-700 font-medium tabular-nums">
+                  {t.formatBgnSummary(totalPriceBgn, totalNights)}
+                </span>
+              </div>
+              <p className="text-xs text-zinc-600 mt-1">
+                {t.perPersonText}{' '}
+                <span className="font-bold text-[#5B7A3A] tabular-nums">~{perPersonPerNightEur} €</span> {t.perNight}
+              </p>
+            </div>
+            <Link
+              href={`/house/reserve?lowSeason=${lowSeasonNights}&highSeason=${highSeasonNights}`}
+              className="px-6 py-3 rounded-xl bg-[#5B7A3A] text-white font-medium text-sm hover:bg-[#4d6831] active:scale-[0.98] transition-all whitespace-nowrap shadow-xs"
+            >
+              {t.continueWithConfig}
+            </Link>
+          </div>
+        </section>
+
+        {/* Included Free in Price - 5x2 Visual Icon Tile Grid */}
+        <section aria-label={t.includedTitle} className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-10 max-w-5xl mx-auto shadow-xs mb-12">
+          <div className="text-center mb-7">
+            <p className="text-xs font-bold tracking-widest uppercase text-[#5B7A3A] mb-1.5">
+              {t.includedBadge}
+            </p>
+            <h2 className="text-2xl sm:text-3xl font-serif font-bold text-zinc-900 text-balance">
+              {t.includedTitle}
+            </h2>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
+            {t.includedTiles.map((tile, idx) => {
+              const Icon = includedIcons[idx] || Check;
+              return (
+                <div
+                  key={idx}
+                  className="p-4 rounded-xl border border-zinc-200/80 bg-white/70 flex flex-col items-center text-center"
+                >
+                  <div className="w-10 h-10 rounded-xl bg-[#5B7A3A]/10 text-[#5B7A3A] flex items-center justify-center mb-2.5 shrink-0">
+                    <Icon className="w-5 h-5" />
+                  </div>
+                  <p className="text-sm font-bold text-zinc-900 leading-tight">{tile.title}</p>
+                  <p className="text-xs text-zinc-600 mt-0.5">{tile.tag}</p>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* House Policies - 4 Big-Value Rule Cards */}
+        <section aria-label={t.policiesTitle} className="max-w-5xl mx-auto mb-12">
+          <h2 className="text-2xl sm:text-3xl font-serif font-bold text-zinc-900 text-center text-balance mb-7">
+            {t.policiesTitle}
+          </h2>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            {t.policies.map((pol, idx) => {
+              const Icon = policyIcons[idx] || Clock;
+              return (
+                <div
+                  key={idx}
+                  className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-5 shadow-xs text-center flex flex-col items-center"
+                >
+                  <div className="w-9 h-9 rounded-xl bg-[#5B7A3A]/10 text-[#5B7A3A] flex items-center justify-center mb-2.5 shrink-0">
+                    <Icon className="w-4 h-4" aria-hidden="true" />
+                  </div>
+                  <p className="text-2xl sm:text-3xl font-serif font-extrabold text-[#3D2B1F] mb-1 tabular-nums">
+                    {pol.value}
+                  </p>
+                  <h3 className="font-bold text-zinc-900 text-xs sm:text-sm leading-tight text-balance">
+                    {pol.title}
+                  </h3>
+                  <p className="text-xs text-zinc-600 mt-1">{pol.tag}</p>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        {/* Atmospheric Bottom CTA Banner */}
+        <section aria-label={t.bottomCtaTitle} className="relative rounded-2xl overflow-hidden border border-zinc-900/10 shadow-xs max-w-4xl mx-auto">
+          <div className="absolute inset-0">
+            <Image
+              src="/Images/House/courtyard-pool-dusk-wide.jpg"
+              alt={t.bottomCtaTitle}
+              fill
+              className="object-cover object-center"
+              sizes="(max-width: 1024px) 100vw, 896px"
+            />
+          </div>
+          <div
+            className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/75 to-black/60"
+            aria-hidden="true"
+          />
+          <div className="relative z-10 px-6 py-12 sm:px-10 sm:py-14 text-center max-w-2xl mx-auto text-white">
+            <h2 className="text-2xl sm:text-3xl font-serif font-bold text-white mb-2 text-balance drop-shadow-xs">
+              {t.bottomCtaTitle}
+            </h2>
+            <p className="text-white/85 text-sm sm:text-base max-w-lg mx-auto mb-6 text-pretty drop-shadow-xs">
+              {t.bottomCtaSubtitle}
+            </p>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+              <Link
+                href="/house/reserve"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl bg-[#5B7A3A] text-white font-semibold text-sm hover:bg-[#4d6831] active:scale-[0.98] transition-all shadow-xs"
+              >
+                <span>{t.ctaReserve}</span>
+                <ArrowRight className="w-4 h-4" aria-hidden="true" />
+              </Link>
+              <Link
+                href="/house/contact"
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl border border-white/30 bg-white/10 backdrop-blur-xs text-white font-semibold text-sm hover:bg-white/20 active:scale-[0.98] transition-all"
+              >
+                <PhoneCall className="w-4 h-4" aria-hidden="true" />
+                <span>{t.ctaContact}</span>
+              </Link>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
   );
 }

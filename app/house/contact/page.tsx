@@ -49,8 +49,8 @@ export default function HouseContactPage() {
       subtitle: 'Ще се радваме да отговорим на всички ваши въпроси, да проверим наличност за желаните от вас дати или да ви съдействаме с организирането на вашето събитие.',
       kristinaName: 'Кристина Иванова',
       kristinaRole: 'Домакин и резервации',
-      kameliyaName: 'Камелия Иванова',
-      kameliyaRole: 'Домакин и настаняване',
+      boyanName: 'Боян Иванов',
+      boyanRole: 'Домакин и настаняване',
       viberBtn: 'Пишете по Viber',
       emailHeading: 'Имейл за запитвания',
       addressTitle: 'Точен адрес',
@@ -89,8 +89,8 @@ export default function HouseContactPage() {
       subtitle: 'Είμαστε στη διάθεσή σας για οποιαδήποτε απορία, έλεγχο διαθεσιμότητας ή οργάνωση της διαμονής σας.',
       kristinaName: 'Κριστίνα Ιβάνοβα',
       kristinaRole: 'Οικοδεσπότης & Κρατήσεις',
-      kameliyaName: 'Καμέλια Ιβάνοβα',
-      kameliyaRole: 'Οικοδεσπότης & Διαμονή',
+      boyanName: 'Μπογιάν Ιβάνοφ',
+      boyanRole: 'Οικοδεσπότης & Διαμονή',
       viberBtn: 'Μήνυμα στο Viber',
       emailHeading: 'Email επικοινωνίας',
       addressTitle: 'Διεύθυνση',
@@ -129,8 +129,8 @@ export default function HouseContactPage() {
       subtitle: 'We are here to answer your questions, check availability for your preferred dates, or assist with planning your mountain escape.',
       kristinaName: 'Kristina Ivanova',
       kristinaRole: 'Co-Host & Reservations',
-      kameliyaName: 'Kameliya Ivanova',
-      kameliyaRole: 'Co-Host & Guest Care',
+      boyanName: 'Boyan Ivanov',
+      boyanRole: 'Co-Host & Guest Care',
       viberBtn: 'Message on Viber',
       emailHeading: 'Inquiries Email',
       addressTitle: 'Property Location',
@@ -172,273 +172,273 @@ export default function HouseContactPage() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-            <p className="text-xs font-bold tracking-widest uppercase text-[#5B7A3A] mb-3">
-              {t.eyebrow}
+          <p className="text-xs font-bold tracking-widest uppercase text-[#5B7A3A] mb-3">
+            {t.eyebrow}
           </p>
           <h1 className="text-3xl sm:text-5xl font-serif font-bold text-zinc-900 tracking-tight mb-4 text-balance">
             {t.title}
           </h1>
-            <p className="text-base sm:text-lg text-zinc-600 leading-relaxed max-w-2xl mx-auto text-pretty">
-              {t.subtitle}
-            </p>
+          <p className="text-base sm:text-lg text-zinc-600 leading-relaxed max-w-2xl mx-auto text-pretty">
+            {t.subtitle}
+          </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-16">
           {/* Host Cards & Info (Left 5 Cols) */}
           <div className="lg:col-span-5 space-y-6">
             {/* Kristina Card */}
-              <div className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-7 shadow-xs">
-                <div className="flex items-start justify-between mb-4">
+            <div className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-7 shadow-xs">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <h2 className="text-lg font-bold text-zinc-900 text-balance">{t.kristinaName}</h2>
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#5B7A3A] mt-0.5">
+                    {t.kristinaRole}
+                  </p>
+                </div>
+                <div className="w-10 h-10 rounded-xl bg-[#5B7A3A]/10 text-[#5B7A3A] flex items-center justify-center" aria-hidden="true">
+                  <Phone className="w-5 h-5" />
+                </div>
+              </div>
+              <div className="space-y-3 pt-2">
+                <a
+                  href="tel:+359878112454"
+                  className="flex items-center gap-3 text-sm font-semibold text-zinc-800 hover:text-[#5B7A3A] transition-colors"
+                >
+                  <Phone className="w-4 h-4 text-zinc-600" aria-hidden="true" />
+                  <span className="tabular-nums">+359 878 112 454</span>
+                </a>
+                <a
+                  href="viber://chat?number=%2B359878112454"
+                  className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#7c529e]/10 text-[#7c529e] text-xs font-bold hover:bg-[#7c529e]/20 transition-colors"
+                >
+                  <ViberIcon className="w-4 h-4" />
+                  <span>{t.viberBtn}</span>
+                </a>
+              </div>
+            </div>
+
+            {/* Boyan Card */}
+            <div className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-7 shadow-xs">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <h2 className="text-lg font-bold text-zinc-900 text-balance">{t.boyanName}</h2>
+                  <p className="text-xs font-bold uppercase tracking-wider text-[#5B7A3A] mt-0.5">
+                    {t.boyanRole}
+                  </p>
+                </div>
+                <div className="w-10 h-10 rounded-xl bg-[#5B7A3A]/10 text-[#5B7A3A] flex items-center justify-center" aria-hidden="true">
+                  <Phone className="w-5 h-5" />
+                </div>
+              </div>
+              <div className="space-y-3 pt-2">
+                <a
+                  href="tel:+359887478595"
+                  className="flex items-center gap-3 text-sm font-semibold text-zinc-800 hover:text-[#5B7A3A] transition-colors"
+                >
+                  <Phone className="w-4 h-4 text-zinc-600" aria-hidden="true" />
+                  <span className="tabular-nums">+359 88 747 8595</span>
+                </a>
+              </div>
+            </div>
+
+            {/* General Contacts Card */}
+            <div className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-7 shadow-xs space-y-4">
+              <div className="flex items-start gap-3">
+                <Mail className="w-5 h-5 text-[#5B7A3A] flex-shrink-0 mt-0.5" aria-hidden="true" />
+                <div>
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-600 mb-1 text-balance">{t.emailHeading}</h3>
+                  <a
+                    href="mailto:abstract.apartments@gmail.com"
+                    className="text-sm font-semibold text-zinc-800 hover:text-[#5B7A3A] transition-colors break-all"
+                  >
+                    abstract.apartments@gmail.com
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-start gap-3 pt-3 border-t border-zinc-200/80">
+                <MapPin className="w-5 h-5 text-[#5B7A3A] flex-shrink-0 mt-0.5" aria-hidden="true" />
+                <div>
+                  <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-600 mb-1 text-balance">{t.addressTitle}</h3>
+                  <p className="text-sm text-zinc-700 leading-relaxed text-pretty">
+                    {t.addressText}
+                  </p>
+                  <a
+                    href="https://maps.app.goo.gl/2p3M23H97QCURvqN7"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 mt-2 text-xs font-bold text-[#5B7A3A] hover:underline"
+                  >
+                    <span>{t.mapsBtn}</span>
+                    <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Contact Form (Right 7 Cols) */}
+          <div className="lg:col-span-7 bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-10 shadow-xs flex flex-col justify-between">
+            {submitted ? (
+              <div className="py-12 text-center my-auto" role="status" aria-live="polite">
+                <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-4" aria-hidden="true">
+                  <CheckCircle2 className="w-8 h-8" />
+                </div>
+                <h3 className="text-2xl font-bold text-zinc-900 mb-2 text-balance">{t.successTitle}</h3>
+                <p className="text-zinc-600 text-sm max-w-md mx-auto mb-6 text-pretty">{t.successText}</p>
+                <button
+                  type="button"
+                  onClick={() => setSubmitted(false)}
+                  className="px-6 py-2.5 rounded-xl bg-zinc-900 text-white text-xs font-semibold hover:bg-zinc-800 transition-colors shadow-xs"
+                >
+                  {t.newMsgBtn}
+                </button>
+              </div>
+            ) : (
+              <form onSubmit={handleSubmit} className="space-y-5">
+                <div>
+                  <h2 className="text-2xl font-serif font-bold text-zinc-900 mb-1 text-balance">
+                    {t.formTitle}
+                  </h2>
+                  <p className="text-xs sm:text-sm text-zinc-600 text-pretty">
+                    {t.formSubtitle}
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                      <h2 className="text-lg font-bold text-zinc-900 text-balance">{t.kristinaName}</h2>
-                      <p className="text-xs font-bold uppercase tracking-wider text-[#5B7A3A] mt-0.5">
-                        {t.kristinaRole}
-                      </p>
+                    <label htmlFor="house-contact-name" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.nameLabel}</label>
+                    <input
+                      id="house-contact-name"
+                      name="name"
+                      type="text"
+                      autoComplete="name"
+                      required
+                      value={formData.name}
+                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                      placeholder={t.namePlaceholder}
+                      className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
+                    />
                   </div>
-                    <div className="w-10 h-10 rounded-xl bg-[#5B7A3A]/10 text-[#5B7A3A] flex items-center justify-center" aria-hidden="true">
-                      <Phone className="w-5 h-5" />
-                    </div>
-                  </div>
-                  <div className="space-y-3 pt-2">
-                    <a
-                      href="tel:+359878112454"
-                      className="flex items-center gap-3 text-sm font-semibold text-zinc-800 hover:text-[#5B7A3A] transition-colors"
-                    >
-                      <Phone className="w-4 h-4 text-zinc-600" aria-hidden="true" />
-                      <span className="tabular-nums">+359 878 112 454</span>
-                    </a>
-                    <a
-                      href="viber://chat?number=%2B359878112454"
-                      className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#7c529e]/10 text-[#7c529e] text-xs font-bold hover:bg-[#7c529e]/20 transition-colors"
-                    >
-                      <ViberIcon className="w-4 h-4" />
-                      <span>{t.viberBtn}</span>
-                    </a>
+                  <div>
+                    <label htmlFor="house-contact-phone" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.phoneLabel}</label>
+                    <input
+                      id="house-contact-phone"
+                      name="phone"
+                      type="tel"
+                      autoComplete="tel"
+                      required
+                      value={formData.phone}
+                      onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                      placeholder="+359 888 123 456"
+                      className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
+                    />
                   </div>
                 </div>
 
-                {/* Kameliya Card */}
-                  <div className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-7 shadow-xs">
-                    <div className="flex items-start justify-between mb-4">
-                      <div>
-                          <h2 className="text-lg font-bold text-zinc-900 text-balance">{t.kameliyaName}</h2>
-                          <p className="text-xs font-bold uppercase tracking-wider text-[#5B7A3A] mt-0.5">
-                            {t.kameliyaRole}
-                          </p>
-                      </div>
-                        <div className="w-10 h-10 rounded-xl bg-[#5B7A3A]/10 text-[#5B7A3A] flex items-center justify-center" aria-hidden="true">
-                          <Phone className="w-5 h-5" />
-                        </div>
-                      </div>
-                      <div className="space-y-3 pt-2">
-                        <a
-                          href="tel:+359889226794"
-                          className="flex items-center gap-3 text-sm font-semibold text-zinc-800 hover:text-[#5B7A3A] transition-colors"
-                        >
-                          <Phone className="w-4 h-4 text-zinc-600" aria-hidden="true" />
-                          <span className="tabular-nums">+359 889 226 794</span>
-                        </a>
-                      </div>
-                    </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label htmlFor="house-contact-email" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.emailLabel}</label>
+                    <input
+                      id="house-contact-email"
+                      name="email"
+                      type="email"
+                      autoComplete="email"
+                      required
+                      value={formData.email}
+                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                      placeholder={t.emailPlaceholder}
+                      className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
+                    />
+                  </div>
+                  <div>
+                    <label htmlFor="house-contact-guests" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.guestsLabel}</label>
+                    <select
+                      id="house-contact-guests"
+                      name="guests"
+                      value={formData.guests}
+                      onChange={(e) => setFormData({ ...formData, guests: e.target.value })}
+                      className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
+                    >
+                      <option value="1-4">{t.guestOptions.opt1}</option>
+                      <option value="5-8">{t.guestOptions.opt2}</option>
+                      <option value="8-10">{t.guestOptions.opt3}</option>
+                      <option value="11-14">{t.guestOptions.opt4}</option>
+                    </select>
+                  </div>
+                </div>
 
-                    {/* General Contacts Card */}
-                      <div className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-7 shadow-xs space-y-4">
-                        <div className="flex items-start gap-3">
-                          <Mail className="w-5 h-5 text-[#5B7A3A] flex-shrink-0 mt-0.5" aria-hidden="true" />
-                          <div>
-                            <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-600 mb-1 text-balance">{t.emailHeading}</h3>
-                            <a
-                              href="mailto:abstract.apartments@gmail.com"
-                              className="text-sm font-semibold text-zinc-800 hover:text-[#5B7A3A] transition-colors break-all"
-                            >
-                              abstract.apartments@gmail.com
-                            </a>
-                          </div>
-                        </div>
+                <div>
+                  <label htmlFor="house-contact-dates" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.datesLabel}</label>
+                  <input
+                    id="house-contact-dates"
+                    name="dates"
+                    type="text"
+                    value={formData.dates}
+                    onChange={(e) => setFormData({ ...formData, dates: e.target.value })}
+                    placeholder={t.datesPlaceholder}
+                    className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
+                  />
+                </div>
 
-                          <div className="flex items-start gap-3 pt-3 border-t border-zinc-200/80">
-                            <MapPin className="w-5 h-5 text-[#5B7A3A] flex-shrink-0 mt-0.5" aria-hidden="true" />
-                            <div>
-                                <h3 className="text-xs font-bold uppercase tracking-wider text-zinc-600 mb-1 text-balance">{t.addressTitle}</h3>
-                                <p className="text-sm text-zinc-700 leading-relaxed text-pretty">
-                                  {t.addressText}
-                                </p>
-                                <a
-                                  href="https://maps.app.goo.gl/2p3M23H97QCURvqN7"
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="inline-flex items-center gap-1.5 mt-2 text-xs font-bold text-[#5B7A3A] hover:underline"
-                                >
-                                  <span>{t.mapsBtn}</span>
-                                  <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                                </a>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
+                <div>
+                  <label htmlFor="house-contact-message" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.messageLabel}</label>
+                  <textarea
+                    id="house-contact-message"
+                    name="message"
+                    rows={4}
+                    value={formData.message}
+                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                    placeholder={t.messagePlaceholder}
+                    className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
+                  />
+                </div>
 
-                      {/* Contact Form (Right 7 Cols) */}
-                        <div className="lg:col-span-7 bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 p-6 sm:p-10 shadow-xs flex flex-col justify-between">
-                          {submitted ? (
-                            <div className="py-12 text-center my-auto" role="status" aria-live="polite">
-                                <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto mb-4" aria-hidden="true">
-                                  <CheckCircle2 className="w-8 h-8" />
-                                </div>
-                                <h3 className="text-2xl font-bold text-zinc-900 mb-2 text-balance">{t.successTitle}</h3>
-                                <p className="text-zinc-600 text-sm max-w-md mx-auto mb-6 text-pretty">{t.successText}</p>
-                                <button
-                                  type="button"
-                                  onClick={() => setSubmitted(false)}
-                                  className="px-6 py-2.5 rounded-xl bg-zinc-900 text-white text-xs font-semibold hover:bg-zinc-800 transition-colors shadow-xs"
-                                >
-                                  {t.newMsgBtn}
-                                </button>
-                              </div>
-                              ) : (
-                              <form onSubmit={handleSubmit} className="space-y-5">
-                                <div>
-                                    <h2 className="text-2xl font-serif font-bold text-zinc-900 mb-1 text-balance">
-                                      {t.formTitle}
-                                    </h2>
-                                      <p className="text-xs sm:text-sm text-zinc-600 text-pretty">
-                                        {t.formSubtitle}
-                                      </p>
-                                    </div>
-
-                                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                      <div>
-                                        <label htmlFor="house-contact-name" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.nameLabel}</label>
-                                        <input
-                                          id="house-contact-name"
-                                          name="name"
-                                          type="text"
-                                          autoComplete="name"
-                                          required
-                                          value={formData.name}
-                                          onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                                          placeholder={t.namePlaceholder}
-                                          className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
-                                        />
-                                      </div>
-                                      <div>
-                                        <label htmlFor="house-contact-phone" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.phoneLabel}</label>
-                                        <input
-                                          id="house-contact-phone"
-                                          name="phone"
-                                          type="tel"
-                                          autoComplete="tel"
-                                          required
-                                          value={formData.phone}
-                                          onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                                          placeholder="+359 888 123 456"
-                                          className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
-                                        />
-                                      </div>
-                                    </div>
-
-                                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                      <div>
-                                        <label htmlFor="house-contact-email" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.emailLabel}</label>
-                                        <input
-                                          id="house-contact-email"
-                                          name="email"
-                                          type="email"
-                                          autoComplete="email"
-                                          required
-                                          value={formData.email}
-                                          onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                                          placeholder={t.emailPlaceholder}
-                                          className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
-                                        />
-                                      </div>
-                                      <div>
-                                        <label htmlFor="house-contact-guests" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.guestsLabel}</label>
-                                        <select
-                                          id="house-contact-guests"
-                                          name="guests"
-                                          value={formData.guests}
-                                          onChange={(e) => setFormData({ ...formData, guests: e.target.value })}
-                                          className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
-                                        >
-                                          <option value="1-4">{t.guestOptions.opt1}</option>
-                                          <option value="5-8">{t.guestOptions.opt2}</option>
-                                          <option value="8-10">{t.guestOptions.opt3}</option>
-                                          <option value="11-14">{t.guestOptions.opt4}</option>
-                                        </select>
-                                      </div>
-                                    </div>
-
-                                    <div>
-                                      <label htmlFor="house-contact-dates" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.datesLabel}</label>
-                                      <input
-                                        id="house-contact-dates"
-                                        name="dates"
-                                        type="text"
-                                        value={formData.dates}
-                                        onChange={(e) => setFormData({ ...formData, dates: e.target.value })}
-                                        placeholder={t.datesPlaceholder}
-                                        className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
-                                      />
-                                    </div>
-
-                                    <div>
-                                      <label htmlFor="house-contact-message" className="block text-xs font-bold text-zinc-700 mb-1.5">{t.messageLabel}</label>
-                                      <textarea
-                                        id="house-contact-message"
-                                        name="message"
-                                        rows={4}
-                                        value={formData.message}
-                                        onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                                        placeholder={t.messagePlaceholder}
-                                        className="w-full px-4 py-3 rounded-xl border border-zinc-300 bg-white text-sm text-zinc-900 focus:outline-none focus:ring-2 focus:ring-[#5B7A3A]/40 focus:border-[#5B7A3A]"
-                                      />
-                                    </div>
-
-                                    <button
-                                      type="submit"
-                                      className="w-full py-3.5 rounded-xl bg-[#5B7A3A] text-white font-medium text-sm hover:bg-[#4d6831] transition-colors shadow-xs hover:shadow-sm flex items-center justify-center gap-2"
-                                    >
-                                      <Send className="w-4 h-4" aria-hidden="true" />
-                                      <span>{t.submitBtn}</span>
-                                    </button>
-                                  </form>
+                <button
+                  type="submit"
+                  className="w-full py-3.5 rounded-xl bg-[#5B7A3A] text-white font-medium text-sm hover:bg-[#4d6831] transition-colors shadow-xs hover:shadow-sm flex items-center justify-center gap-2"
+                >
+                  <Send className="w-4 h-4" aria-hidden="true" />
+                  <span>{t.submitBtn}</span>
+                </button>
+              </form>
             )}
-                                </div>
-                            </div>
+          </div>
+        </div>
 
         {/* Map Embed Card */}
-                              <div className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 overflow-hidden shadow-xs">
-                                <div className="p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-zinc-200/80">
-                                  <div>
-                                      <h2 className="text-xl sm:text-2xl font-serif font-bold text-zinc-900 text-balance">
-                                        {t.mapHeading}
-                                      </h2>
-                                        <p className="text-xs sm:text-sm text-zinc-600 mt-1 text-pretty">
-                                          {t.mapSubheading}
-                                        </p>
-                                      </div>
-                                      <a
-                                        href="https://maps.app.goo.gl/2p3M23H97QCURvqN7"
-                                        target="_blank"
-                                        rel="noopener noreferrer"
-                                        className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#5B7A3A] text-white text-xs font-semibold hover:bg-[#4d6831] transition-colors whitespace-nowrap self-start sm:self-auto shadow-xs"
-                                      >
-                                        <span>{t.mapsBtn}</span>
-                                        <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
-                                      </a>
-                                  </div>
-                                  <div className="w-full h-80 sm:h-96 relative">
-                                    <iframe
-                                      src={`https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d46797.77660232497!2d24.5200!3d43.0800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a976f62bbfdd49%3A0xa00a014cd0ea340!2zNTAyNSDQk9C-0LvQtdGG!5e0!3m2!1s${t.mapLang}!2sbg!4v1700000000000!5m2!1s${t.mapLang}!2sbg`}
-                                      width="100%"
-                                      height="100%"
-                                      style={{ border: 0 }}
-                                      allowFullScreen
-                                      loading="lazy"
-                                      referrerPolicy="no-referrer-when-downgrade"
-                                      title={t.mapIframeTitle}
-                                    />
-                                  </div>
+        <div className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 overflow-hidden shadow-xs">
+          <div className="p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-zinc-200/80">
+            <div>
+              <h2 className="text-xl sm:text-2xl font-serif font-bold text-zinc-900 text-balance">
+                {t.mapHeading}
+              </h2>
+              <p className="text-xs sm:text-sm text-zinc-600 mt-1 text-pretty">
+                {t.mapSubheading}
+              </p>
+            </div>
+            <a
+              href="https://maps.app.goo.gl/2p3M23H97QCURvqN7"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#5B7A3A] text-white text-xs font-semibold hover:bg-[#4d6831] transition-colors whitespace-nowrap self-start sm:self-auto shadow-xs"
+            >
+              <span>{t.mapsBtn}</span>
+              <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
+            </a>
+          </div>
+          <div className="w-full h-80 sm:h-96 relative">
+            <iframe
+              src={`https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d46797.77660232497!2d24.5200!3d43.0800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a976f62bbfdd49%3A0xa00a014cd0ea340!2zNTAyNSDQk9C-0LvQtdGG!5e0!3m2!1s${t.mapLang}!2sbg!4v1700000000000!5m2!1s${t.mapLang}!2sbg`}
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title={t.mapIframeTitle}
+            />
+          </div>
         </div>
       </div>
     </main>

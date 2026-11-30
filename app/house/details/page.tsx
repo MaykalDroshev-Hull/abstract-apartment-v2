@@ -38,8 +38,8 @@ import {
 const ROOM_IMAGES = [
   '/Images/House/hearth-room-wide.jpg',
   '/Images/House/large-room-wide.jpg',
-  '/Images/House/large-room-seating-windows.jpg',
-  '/Images/House/hearth-room-toward-veranda.jpg',
+  '/Images/House/house-annex-suite-timber-trusses-bed.jpg',
+  '/Images/House/house-bedroom-revival-suite-carved-wood.jpg',
 ];
 
 export default function HouseDetailsPage() {
@@ -721,7 +721,7 @@ export default function HouseDetailsPage() {
               <div className="lg:col-span-5 grid grid-cols-2 gap-3">
                 <div className="col-span-2 relative h-60 sm:h-64 rounded-xl overflow-hidden border border-zinc-300/80">
                   <Image
-                    src="/Images/House/hearth-room-cauldron-shelves.jpg"
+                    src="/Images/House/house-mehana-fireplace-woodstove-tavern.jpg"
                     alt={t.tavernAlts[0]}
                     fill
                     className="object-cover"
@@ -738,7 +738,7 @@ export default function HouseDetailsPage() {
                 </div>
                 <div className="col-span-2 relative h-44 rounded-xl overflow-hidden border border-zinc-300/80">
                   <Image
-                    src="/Images/House/hearth-room-rocking-chair.jpg"
+                    src="/Images/House/house-mehana-kitchen-counter-dining.jpg"
                     alt={t.tavernAlts[1]}
                     fill
                     className="object-cover"
@@ -819,9 +819,9 @@ export default function HouseDetailsPage() {
             <h2 className="sr-only text-balance">{t.spaTitle}</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
               {[
-                '/Images/House/pool-turquoise-water-closeup.jpg',
-                '/Images/House/courtyard-pool-from-porch.jpg',
-                '/Images/House/courtyard-pool-dusk-wide.jpg',
+                '/Images/House/house-outdoor-hot-jacuzzi-bubbles.jpg',
+                '/Images/House/house-infrared-sauna-glass-cabin.jpg',
+                '/Images/House/house-pool-courtyard-stone-walkway.jpg',
               ].map((src, idx) => (
                 <div
                   key={src}

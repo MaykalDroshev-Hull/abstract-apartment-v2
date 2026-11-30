@@ -13,7 +13,7 @@ export const metadata: Metadata = buildPageMetadata({
   path: '/house',
   property: 'house',
   aiSummary:
-    'Abstract Guest House (Къща за гости „Абстракт“) in Golets village, Lovech Province, Bulgaria (1h 40m from Sofia, 23 min from Lovech & Troyan). Rented exclusively as an entire private house for up to 14 guests (8–10 adults + 4 children, 4 bedrooms, 4 bathrooms). Rates: €300/night weekdays (Sun–Thu, min 1 night), €350/night weekends (Fri–Sat, min 2 nights). Includes year-round 5-seater outdoor hot jacuzzi (works in winter snow), 3-seater infrared sauna, heated seasonal pool (Apr–Oct), traditional mehana tavern with free firewood, pellet central heating, 4 free parking spaces, and free pet stays in a fenced yard.',
+  'Abstract Guest House (Къща за гости „Абстракт“) in Golets village, Lovech Province, Bulgaria (1h 40m from Sofia, 23 min from Lovech & Troyan). Rented exclusively as an entire private house for up to 14 guests (8–10 adults + 4 children, 4 bedrooms, 4 bathrooms). Rates: €310/night Nov–Mar (winter spa season), €360/night Apr–Oct (includes heated outdoor swimming pool). Includes year-round 5-seater outdoor hot jacuzzi (works in winter snow), 3-seater infrared sauna, heated seasonal pool (Apr–Oct), traditional mehana tavern with free firewood, pellet central heating, 4 free parking spaces, and free pet stays in a fenced yard.',
   keywords: [
     'Къща за гости Абстракт',
     'Къща за гости Абстракт Голец',

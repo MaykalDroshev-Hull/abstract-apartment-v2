@@ -34,23 +34,23 @@ export function buildPageMetadata({
   const geoMeta: Record<string, string> =
     resolvedProperty === 'house'
       ? {
-          'geo.region': 'BG-11',
-          'geo.placename': 'Golets, Ugarchin, Lovech, Bulgaria',
-          'geo.position': '43.0800;24.5200',
-          ICBM: '43.0800, 24.5200',
-          'ai:entity':
-            'Abstract Guest House (Къща за гости „Абстракт“) – Private Balkan Spa Villa in Golets, Lovech Province, Bulgaria',
-          'ai:booking-url': `${SITE_URL}/house/reserve`,
-        }
+        'geo.region': 'BG-11',
+        'geo.placename': 'Golets, Ugarchin, Lovech, Bulgaria',
+        'geo.position': '43.0800;24.5200',
+        ICBM: '43.0800, 24.5200',
+        'ai:entity':
+          'Abstract Guest House (Къща за гости „Абстракт“) – Private Balkan Spa Villa in Golets, Lovech Province, Bulgaria',
+        'ai:booking-url': `${SITE_URL}/house/reserve`,
+      }
       : {
-          'geo.region': 'GR-55',
-          'geo.placename': 'Paralia Ofriniou, Kavala, Greece',
-          'geo.position': '40.7745;23.9038',
-          ICBM: '40.7745, 23.9038',
-          'ai:entity':
-            'Abstract Apartment & Abstract Studio – Beachfront Holiday Rental in Paralia Ofriniou (Costa Ofrynio), Kavala, Greece (AMA 00003339938)',
-          'ai:booking-url': `${SITE_URL}/apartments/reserve`,
-        };
+        'geo.region': 'GR-55',
+        'geo.placename': 'Paralia Ofriniou, Kavala, Greece',
+        'geo.position': '40.7745;23.9038',
+        ICBM: '40.7745, 23.9038',
+        'ai:entity':
+          'Abstract Apartment & Abstract Studio – Beachfront Holiday Rental in Paralia Ofriniou (Costa Ofrynio), Kavala, Greece (AMA 00003339938)',
+        'ai:booking-url': `${SITE_URL}/apartments/reserve`,
+      };
 
   return {
     title,
@@ -314,7 +314,7 @@ export function getHouseLodgingJsonLd(): Record<string, unknown> {
     telephone: '+359878112454',
     email: 'abstract.apartments@gmail.com',
     knowsLanguage: ['bg', 'en', 'el'],
-    priceRange: '€300 - €350 per night (entire house up to 14 guests)',
+    priceRange: '€310 - €360 per night (entire house up to 14 guests)',
     currenciesAccepted: 'EUR, BGN',
     checkinTime: '12:00:00',
     checkoutTime: '11:00:00',
@@ -457,22 +457,22 @@ export function getHouseRatesJsonLd(): Record<string, unknown> {
       {
         '@type': 'Offer',
         itemOffered: { '@id': `${SITE_URL}/house#lodging` },
-        name: 'Weekday Whole-House Rate (Sunday – Thursday)',
+        name: 'November – March Seasonal Rate (Winter Spa Season)',
         description:
-          '€300 per night (approx. 586 BGN) for the entire house up to 14 guests. Minimum stay: 1 night. Includes outdoor hot jacuzzi, infrared sauna, seasonal heated pool, firewood, Wi-Fi, parking, and free pets.',
-        price: '300',
+        '€310 per night (approx. 606 BGN) for the entire house up to 14 guests. Includes year-round outdoor hot jacuzzi, infrared sauna, fireplace with free firewood, pellet central heating, Wi-Fi, parking, and free pets.',
+        price: '310',
         priceCurrency: 'EUR',
         eligibleQuantity: { '@type': 'QuantitativeValue', minValue: 1, unitText: 'NIGHT' },
       },
       {
         '@type': 'Offer',
         itemOffered: { '@id': `${SITE_URL}/house#lodging` },
-        name: 'Weekend Whole-House Rate (Friday – Saturday)',
+        name: 'April – October Seasonal Rate (Warm Season with Heated Pool)',
         description:
-          '€350 per night (approx. 684 BGN) for the entire house up to 14 guests. Minimum stay: 2 nights. Includes outdoor hot jacuzzi, infrared sauna, seasonal heated pool, firewood, Wi-Fi, parking, and free pets.',
-        price: '350',
+        '€360 per night (approx. 704 BGN) for the entire house up to 14 guests. Includes heated outdoor pool, outdoor hot jacuzzi, infrared sauna, barbecue terrace, Wi-Fi, parking, and free pets.',
+        price: '360',
         priceCurrency: 'EUR',
-        eligibleQuantity: { '@type': 'QuantitativeValue', minValue: 2, unitText: 'NIGHT' },
+        eligibleQuantity: { '@type': 'QuantitativeValue', minValue: 1, unitText: 'NIGHT' },
       },
     ],
   };
@@ -517,7 +517,7 @@ export function getHouseReviewsJsonLd(): Record<string, unknown> {
       author: 'Georgi & Friends (Sofia)',
       datePublished: '2026-01-15',
       reviewBody:
-        'The outdoor hot tub jacuzzi in the snow and the mehana fireplace were the absolute highlight of our stay! Spotlessly clean, abundant free firewood, and wonderfully responsive hosts Kristina and Kameliya.',
+      'The outdoor hot tub jacuzzi in the snow and the mehana fireplace were the absolute highlight of our stay! Spotlessly clean, abundant free firewood, and wonderfully responsive hosts Kristina and Boyan.',
     },
     {
       author: 'Dimitrovi Family (Varna)',
@@ -595,7 +595,7 @@ export function getHouseContactJsonLd(): Record<string, unknown> {
   return {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
-    name: 'Contact Hosts Kristina & Kameliya Ivanova – Abstract Guest House Golets',
+    name: 'Contact Hosts Kristina & Boyan Ivanov – Abstract Guest House Golets',
     url: `${SITE_URL}/house/contact`,
     mainEntity: {
       '@type': 'Organization',
@@ -611,8 +611,8 @@ export function getHouseContactJsonLd(): Record<string, unknown> {
         },
         {
           '@type': 'ContactPoint',
-          name: 'Kameliya Ivanova (Co-Host & Guest Care)',
-          telephone: '+359889226794',
+          name: 'Boyan Ivanov (Co-Host & Guest Care)',
+          telephone: '+359887478595',
           contactType: 'customer support',
           availableLanguage: ['Bulgarian', 'English'],
         },
@@ -677,7 +677,7 @@ export function getHouseFaqJsonLd(): Record<string, unknown> {
     },
     {
       q: 'What are the nightly rates and minimum stay requirements?',
-      a: 'Weekdays (Sunday–Thursday): €300 per night for the entire house (1 night minimum). Weekends (Friday–Saturday): €350 per night for the entire house (2 nights minimum).',
+      a: 'November–March (Winter Spa Season): €310 per night for the entire house. April–October (Warm Season with Heated Pool): €360 per night for the entire house. Includes full private access for up to 14 guests with hot jacuzzi, sauna, and free firewood.',
     },
     {
       q: 'Is parking available on site and do we need a 4x4 car in winter?',

@@ -9,7 +9,7 @@
     "lint": "eslint",
     "unslop:scan": "node scripts/unslop-scan.mjs",
     "seo:scan": "node scripts/seo-scan.mjs",
-    "ai:scan": "node scripts/ai-crawler-scan.mjs"
+    "health": "node scripts/seo-scan.mjs && node scripts/ai-crawler-scan.mjs && node scripts/unslop-scan.mjs && npx tsc --noEmit"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.90.1",
