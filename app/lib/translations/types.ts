@@ -664,6 +664,7 @@ export interface Translations {
         apartmentOptions: {
           apartment: string;
           studio: string;
+          house?: string;
         };
         checkIn: string;
         checkOut: string;

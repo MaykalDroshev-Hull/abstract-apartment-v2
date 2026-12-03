@@ -16,14 +16,14 @@ export function HouseRoomsSection() {
       ? {
           eyebrow: 'Самостоятелно наемане • Цялата къща',
           subtitle:
-            'Пълно уединение за вашата компания – 4 възрожденски спални и просторна механа с камина.',
+            'Пълно уединение за вашата компания – 4 възрожденски спални и просторна механа с камина на пелети.',
           ctaText: 'Разгледайте стаите и механата',
           stats: [
-            { value: '14', suffix: '', label: 'Макс. гости', sublabel: '8–10 възрастни + 4 деца' },
-            { value: '4', suffix: '', label: 'Спални', sublabel: 'възрожденски уют и климатизация' },
-            { value: '4', suffix: '', label: 'Бани', sublabel: '2 собствени и 2 етажни' },
-            { value: '100', suffix: '%', label: 'Само за вас', sublabel: 'без други гости в имота' },
-            { value: '1', suffix: '', label: 'Механа с камина', sublabel: 'включени дърва за огрев' },
+            { value: '15', suffix: '', label: 'Макс. гости' },
+            { value: '4', suffix: '', label: 'Спални' },
+            { value: '4', suffix: '', label: 'Бани' },
+            { value: '100', suffix: '%', label: 'Само за вас' },
+            { value: '1', suffix: '', label: 'Механа с камина на пелети' },
           ],
           cards: [
             {
@@ -54,14 +54,14 @@ export function HouseRoomsSection() {
       ? {
           eyebrow: 'Αποκλειστική χρήση • Ολόκληρο το σπίτι',
           subtitle:
-            'Πλήρης ιδιωτικότητα για την παρέα σας – 4 παραδοσιακά υπνοδωμάτια και ταβέρνα με τζάκι.',
+            'Πλήρης ιδιωτικότητα για την παρέα σας – 4 παραδοσιακά υπνοδωμάτια και ταβέρνα με τζάκι πέλλετ.',
           ctaText: 'Δείτε τα δωμάτια και την ταβέρνα',
           stats: [
-            { value: '14', suffix: '', label: 'Επισκέπτες', sublabel: '8–10 ενήλικες + 4 παιδιά' },
-            { value: '4', suffix: '', label: 'Υπνοδωμάτια', sublabel: 'παραδοσιακή άνεση' },
-            { value: '4', suffix: '', label: 'Μπάνια', sublabel: '2 ιδιωτικά και 2 ορόφου' },
-            { value: '100', suffix: '%', label: 'Ιδιωτικότητα', sublabel: 'χωρίς άλλους επισκέπτες' },
-            { value: '1', suffix: '', label: 'Ταβέρνα με τζάκι', sublabel: 'με δωρεάν καυσόξυλα' },
+            { value: '15', suffix: '', label: 'Επισκέπτες' },
+            { value: '4', suffix: '', label: 'Υπνοδωμάτια' },
+            { value: '4', suffix: '', label: 'Μπάνια' },
+            { value: '100', suffix: '%', label: 'Ιδιωτικότητα' },
+            { value: '1', suffix: '', label: 'Ταβέρνα με τζάκι πέλλετ' },
           ],
           cards: [
             {
@@ -91,14 +91,14 @@ export function HouseRoomsSection() {
       : {
           eyebrow: 'Exclusive rental • Entire estate',
           subtitle:
-            'Total privacy for your group — 4 Revival bedrooms plus a stone-fireplace gathering tavern.',
+            'Total privacy for your group — 4 Revival bedrooms plus a gathering tavern with pellet fireplace.',
           ctaText: 'Explore All Rooms & Tavern',
           stats: [
-            { value: '14', suffix: '', label: 'Max Guests', sublabel: '8–10 adults + 4 children' },
-            { value: '4', suffix: '', label: 'Bedrooms', sublabel: 'Revival heritage & climate control' },
-            { value: '4', suffix: '', label: 'Bathrooms', sublabel: '2 en-suite & 2 floor baths' },
-            { value: '100', suffix: '%', label: 'Private Estate', sublabel: 'zero other guests on site' },
-            { value: '1', suffix: '', label: 'Fireplace Tavern', sublabel: 'free firewood included' },
+            { value: '15', suffix: '', label: 'Max Guests' },
+            { value: '4', suffix: '', label: 'Bedrooms' },
+            { value: '4', suffix: '', label: 'Bathrooms' },
+            { value: '100', suffix: '%', label: 'Private Estate' },
+            { value: '1', suffix: '', label: 'Tavern with Pellet Fireplace' },
           ],
           cards: [
             {
@@ -159,9 +159,6 @@ export function HouseRoomsSection() {
                 </div>
                 <div className="mt-2.5 text-sm sm:text-base font-bold text-zinc-900 tracking-tight text-balance">
                   {stat.label}
-                </div>
-                <div className="mt-1 text-xs text-zinc-600 leading-snug text-pretty">
-                  {stat.sublabel}
                 </div>
               </div>
             ))}

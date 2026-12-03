@@ -38,6 +38,7 @@ export function AdminDashboard({ onLogout }: AdminDashboardProps) {
   const [bookings, setBookings] = useState<Booking[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [showAll, setShowAll] = useState(false);
+  const [selectedProperty, setSelectedProperty] = useState<number>(1); // Default to Apartment (1)
   const [isAddingBooking, setIsAddingBooking] = useState(false);
   const [editingBooking, setEditingBooking] = useState<Booking | null>(null);
   const [activeTab, setActiveTab] = useState<'bookings' | 'expenses' | 'statistics'>('bookings');
@@ -64,7 +65,7 @@ export function AdminDashboard({ onLogout }: AdminDashboardProps) {
 
   const loadBookings = async () => {
     try {
-      const res = await fetch('/api/bookings?apartmentid=1');
+      const res = await fetch('/api/bookings');
       const data = await res.json();
       setBookings(data.bookings || []);
     } catch (error) {
@@ -123,7 +124,7 @@ export function AdminDashboard({ onLogout }: AdminDashboardProps) {
       PaidPrice: '',
       cleaning_hours: '',
       Comments: '',
-      apartmentid: '1',
+      apartmentid: String(selectedProperty),
     });
     setErrors({});
     setIsAddingBooking(false);
@@ -147,6 +148,7 @@ export function AdminDashboard({ onLogout }: AdminDashboardProps) {
       });
 
       if (res.ok) {
+        setSelectedProperty(parseInt(formData.apartmentid, 10) || 1);
         await loadBookings();
         resetForm();
         toast.success(t.admin.dashboard.addSuccess, {
@@ -213,6 +215,7 @@ export function AdminDashboard({ onLogout }: AdminDashboardProps) {
       });
 
       if (res.ok) {
+        setSelectedProperty(parseInt(formData.apartmentid, 10) || 1);
         await loadBookings();
         resetForm();
         toast.success(t.admin.dashboard.updateSuccess, {
@@ -373,12 +376,28 @@ export function AdminDashboard({ onLogout }: AdminDashboardProps) {
     }
   };
 
+  const propertyBookings = bookings.filter(b => Number(b.apartmentid) === selectedProperty);
+
+  const getUnconfirmedCount = (propertyId: number) =>
+    bookings.filter(
+      b =>
+        Number(b.apartmentid) === propertyId &&
+        b.rfstatusid === 1 &&
+        (showAll || isAfter(parseISO(b.CheckOutDT), new Date()))
+    ).length;
+
+  const propertyOptions = [
+    { id: 2, label: t.admin.dashboard.form.apartmentOptions?.studio || 'Студио' },
+    { id: 1, label: t.admin.dashboard.form.apartmentOptions?.apartment || 'Апартамент' },
+    { id: 3, label: t.admin.dashboard.form.apartmentOptions?.house || 'Къща' },
+  ];
+
   const getOverlappingBookingIDs = () => {
     const overlappingIDs = new Set<number>();
-    for (let i = 0; i < bookings.length; i++) {
-      for (let j = i + 1; j < bookings.length; j++) {
-        const a = bookings[i];
-        const b = bookings[j];
+    for (let i = 0; i < propertyBookings.length; i++) {
+      for (let j = i + 1; j < propertyBookings.length; j++) {
+        const a = propertyBookings[i];
+        const b = propertyBookings[j];
 
         const aStart = parseISO(a.CheckInDT);
         const aEnd = parseISO(a.CheckOutDT);
@@ -398,8 +417,8 @@ export function AdminDashboard({ onLogout }: AdminDashboardProps) {
 
   const overlappingIDs = getOverlappingBookingIDs();
   const allFilteredBookings = showAll
-    ? bookings
-    : bookings.filter(b => isAfter(parseISO(b.CheckOutDT), new Date()));
+    ? propertyBookings
+    : propertyBookings.filter(b => isAfter(parseISO(b.CheckOutDT), new Date()));
   
   // Separate unconfirmed (rfstatusid === 1) and confirmed (rfstatusid === 2) bookings
   const unconfirmedBookings = allFilteredBookings.filter(b => b.rfstatusid === 1);
@@ -713,26 +732,68 @@ export function AdminDashboard({ onLogout }: AdminDashboardProps) {
         {/* Bookings List */}
         <div className="bg-white rounded-lg shadow-lg border border-zinc-200">
           <div className="p-4 sm:p-6 border-b border-zinc-200">
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4">
+            <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
               <h2 className="text-lg sm:text-xl font-serif font-semibold text-zinc-900">
                 {showAll ? t.admin.dashboard.allBookings : t.admin.dashboard.upcomingBookings}
               </h2>
-              <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 sm:gap-4">
-                <button
-                  onClick={() => setShowAll(!showAll)}
-                  className="px-4 py-2 rounded-lg border border-zinc-300 bg-white text-zinc-700 hover:bg-zinc-50 transition-colors text-sm"
+              <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 sm:gap-4">
+                {/* Property Filter Radio Buttons: Studio, Apartment (default), House */}
+                <div
+                  role="radiogroup"
+                  aria-label={t.admin.dashboard.form.apartment}
+                  className="flex flex-wrap items-center gap-2 sm:gap-3"
                 >
-                  {showAll ? t.admin.dashboard.showUpcoming : t.admin.dashboard.showAll}
-                </button>
-                {!isAddingBooking && !editingBooking && (
+                  {propertyOptions.map((option) => {
+                    const isSelected = selectedProperty === option.id;
+                    const unconfirmedCount = getUnconfirmedCount(option.id);
+                    return (
+                      <label
+                        key={option.id}
+                        className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border text-sm font-medium cursor-pointer transition-colors select-none ${
+                          isSelected
+                            ? 'border-[#9D7F5F] bg-[#9D7F5F]/10 text-zinc-900'
+                            : 'border-zinc-300 bg-white text-zinc-700 hover:bg-zinc-50'
+                        }`}
+                      >
+                        <input
+                          type="radio"
+                          name="propertyFilter"
+                          value={option.id}
+                          checked={isSelected}
+                          onChange={() => setSelectedProperty(option.id)}
+                          className="h-4 w-4 accent-[#9D7F5F] cursor-pointer"
+                        />
+                        <span>{option.label}</span>
+                        {unconfirmedCount > 0 && (
+                          <span className="inline-flex items-center justify-center min-w-[1.25rem] h-5 px-1.5 rounded-full text-xs font-semibold bg-amber-100 text-amber-800">
+                            {unconfirmedCount}
+                          </span>
+                        )}
+                      </label>
+                    );
+                  })}
+                </div>
+
+                <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 sm:gap-3">
                   <button
-                    onClick={() => setIsAddingBooking(true)}
-                    className="flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-[#9D7F5F] text-white hover:bg-[#8B6F47] transition-colors text-sm"
+                    onClick={() => setShowAll(!showAll)}
+                    className="px-4 py-2 rounded-lg border border-zinc-300 bg-white text-zinc-700 hover:bg-zinc-50 transition-colors text-sm"
                   >
-                    <Plus className="w-4 h-4" />
-                    {t.admin.dashboard.addBooking}
+                    {showAll ? t.admin.dashboard.showUpcoming : t.admin.dashboard.showAll}
                   </button>
-                )}
+                  {!isAddingBooking && !editingBooking && (
+                    <button
+                      onClick={() => {
+                        setFormData(prev => ({ ...prev, apartmentid: String(selectedProperty) }));
+                        setIsAddingBooking(true);
+                      }}
+                      className="flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-[#9D7F5F] text-white hover:bg-[#8B6F47] transition-colors text-sm"
+                    >
+                      <Plus className="w-4 h-4" />
+                      {t.admin.dashboard.addBooking}
+                    </button>
+                  )}
+                </div>
               </div>
             </div>
           </div>

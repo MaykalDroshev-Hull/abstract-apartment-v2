@@ -29,7 +29,7 @@ export default function HouseFaqPage() {
       subtitle: 'Бързи факти за наемането, СПА зоната и правилата в Къща за гости „Абстракт“.',
       quickFacts: [
         { val: '100%', label: 'Само цялата къща' },
-        { val: '14', label: 'Макс. гости' },
+        { val: '15', label: 'Макс. гости' },
         { val: '365 дни', label: 'Горещо джакузи' },
         { val: '0 €', label: 'Домашни любимци' },
       ],
@@ -40,7 +40,7 @@ export default function HouseFaqPage() {
         },
         {
           q: 'Какъв е максималният капацитет на къщата?',
-          a: 'До 14 гости (8–10 възрастни и 4 деца) в 4 спални с двойни легла и разтегателни дивани.',
+          a: 'До 15 гости в 4 спални с двойни легла и разтегателни дивани.',
         },
         {
           q: 'Кога са часовете за настаняване и освобождаване?',
@@ -48,7 +48,7 @@ export default function HouseFaqPage() {
         },
         {
           q: 'Работи ли външното джакузи през зимата при сняг?',
-          a: 'Да – 5-местното външно джакузи поддържа гореща вода целогодишно, включително сред сняг.',
+          a: 'Да – външното джакузи поддържа гореща вода целогодишно, включително сред сняг.',
         },
         {
           q: 'В кои месеци работи отопляемият външен басейн?',
@@ -68,7 +68,7 @@ export default function HouseFaqPage() {
         },
         {
           q: 'Какви са цените и минималният престой?',
-          a: 'Ноември–Март (Зимен СПА сезон): 310 € / вечер. Април–Октомври (Летен сезон с отопляем басейн): 360 € / вечер за цялата къща до 14 души.',
+          a: 'Ноември–Март (Зимен СПА сезон): 310 € / вечер. Април–Октомври (Летен сезон с отопляем басейн): 360 € / вечер за цялата къща до 15 души.',
         },
         {
           q: 'Има ли паркинг пред къщата?',
@@ -94,7 +94,7 @@ export default function HouseFaqPage() {
       subtitle: 'Σύντομες απαντήσεις για την αποκλειστική κράτηση, το σπα και τους κανόνες.',
       quickFacts: [
         { val: '100%', label: 'Ολόκληρο το σπίτι' },
-        { val: '14', label: 'Μέγιστα άτομα' },
+        { val: '15', label: 'Μέγιστα άτομα' },
         { val: '365 ημ.', label: 'Ζεστό τζακούζι' },
         { val: '0 €', label: 'Κατοικίδια δωρεάν' },
       ],
@@ -105,7 +105,7 @@ export default function HouseFaqPage() {
         },
         {
           q: 'Ποια είναι η μέγιστη χωρητικότητα;',
-          a: 'Έως 14 άτομα (8–10 ενήλικες + 4 παιδιά) σε 4 ευρύχωρα υπνοδωμάτια.',
+          a: 'Έως 15 άτομα σε 4 ευρύχωρα υπνοδωμάτια.',
         },
         {
           q: 'Ώρες άφιξης και αναχώρησης;',
@@ -113,7 +113,7 @@ export default function HouseFaqPage() {
         },
         {
           q: 'Λειτουργεί το εξωτερικό τζακούζι τον χειμώνα;',
-          a: 'Ναι, το 5θέσιο τζακούζι διατηρεί ζεστό νερό όλο τον χρόνο, ακόμη και στο χιόνι.',
+          a: 'Ναι, το εξωτερικό τζακούζι διατηρεί ζεστό νερό όλο τον χρόνο, ακόμη και στο χιόνι.',
         },
         {
           q: 'Πότε λειτουργεί η θερμαινόμενη πισίνα;',
@@ -159,7 +159,7 @@ export default function HouseFaqPage() {
       subtitle: 'Quick answers on whole-house booking, four-season spa facilities, and house rules.',
       quickFacts: [
         { val: '100%', label: 'Whole House Only' },
-        { val: '14', label: 'Max Guests' },
+        { val: '15', label: 'Max Guests' },
         { val: '365d', label: 'Winter Hot Tub' },
         { val: '0 €', label: 'Pets Stay Free' },
       ],
@@ -170,7 +170,7 @@ export default function HouseFaqPage() {
         },
         {
           q: 'What is the maximum guest capacity?',
-          a: 'Up to 14 guests (8–10 adults + 4 children) across 4 bedrooms with double and sofa beds.',
+          a: 'Up to 15 guests across 4 bedrooms with double and sofa beds.',
         },
         {
           q: 'What are the check-in and check-out times?',
@@ -178,7 +178,7 @@ export default function HouseFaqPage() {
         },
         {
           q: 'Does the outdoor jacuzzi operate in winter snow?',
-          a: 'Yes — the 5-seat outdoor hot tub stays heated 365 days a year, including snowy nights.',
+          a: 'Yes — the outdoor hot tub stays heated 365 days a year, including snowy nights.',
         },
         {
           q: 'When is the outdoor swimming pool heated and open?',
@@ -198,7 +198,7 @@ export default function HouseFaqPage() {
         },
         {
           q: 'What are the nightly rates and minimum stay?',
-          a: 'November–March (Winter Spa Season): 310 € / night. April–October (Warm Season with Heated Pool): 360 € / night for the entire estate up to 14 guests.',
+          a: 'November–March (Winter Spa Season): 310 € / night. April–October (Warm Season with Heated Pool): 360 € / night for the entire estate up to 15 guests.',
         },
         {
           q: 'Is parking available on site?',

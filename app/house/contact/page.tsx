@@ -63,12 +63,12 @@ export default function HouseContactPage() {
       phoneLabel: 'Телефон за връзка',
       emailLabel: 'Имейл адрес',
       emailPlaceholder: 'ivan@primer.bg',
-      guestsLabel: 'Очакван брой гости (до 14)',
+      guestsLabel: 'Очакван брой гости (до 15)',
       guestOptions: {
         opt1: '1 - 4 гости',
         opt2: '5 - 8 гости',
         opt3: '8 - 10 гости',
-        opt4: '11 - 14 гости (пълен капацитет)',
+        opt4: '11 - 15 гости (пълен капацитет)',
       },
       datesLabel: 'Желани дати (настаняване / напускане)',
       datesPlaceholder: 'напр. 15.08 - 18.08 (3 нощувки)',
@@ -103,12 +103,12 @@ export default function HouseContactPage() {
       phoneLabel: 'Τηλέφωνο',
       emailLabel: 'Email',
       emailPlaceholder: 'name@example.com',
-      guestsLabel: 'Αριθμός επισκεπτών (έως 14)',
+      guestsLabel: 'Αριθμός επισκεπτών (έως 15)',
       guestOptions: {
         opt1: '1 - 4 επισκέπτες',
         opt2: '5 - 8 επισκέπτες',
         opt3: '8 - 10 επισκέπτες',
-        opt4: '11 - 14 επισκέπτες (πλήρης χωρητικότητα)',
+        opt4: '11 - 15 επισκέπτες (πλήρης χωρητικότητα)',
       },
       datesLabel: 'Επιθυμητές ημερομηνίες',
       datesPlaceholder: 'π.χ. 15.08 - 18.08 (3 διανυκτερεύσεις)',
@@ -143,12 +143,12 @@ export default function HouseContactPage() {
       phoneLabel: 'Phone Number',
       emailLabel: 'Email Address',
       emailPlaceholder: 'name@example.com',
-      guestsLabel: 'Estimated Guest Count (up to 14)',
+      guestsLabel: 'Estimated Guest Count (up to 15)',
       guestOptions: {
         opt1: '1 - 4 guests',
         opt2: '5 - 8 guests',
         opt3: '8 - 10 guests',
-        opt4: '11 - 14 guests (full capacity)',
+        opt4: '11 - 15 guests (full capacity)',
       },
       datesLabel: 'Desired Dates (Check-in / Check-out)',
       datesPlaceholder: 'e.g. Aug 15 - Aug 18 (3 nights)',
@@ -363,7 +363,7 @@ export default function HouseContactPage() {
                       <option value="1-4">{t.guestOptions.opt1}</option>
                       <option value="5-8">{t.guestOptions.opt2}</option>
                       <option value="8-10">{t.guestOptions.opt3}</option>
-                      <option value="11-14">{t.guestOptions.opt4}</option>
+                      <option value="11-15">{t.guestOptions.opt4}</option>
                     </select>
                   </div>
                 </div>
@@ -429,7 +429,7 @@ export default function HouseContactPage() {
           </div>
           <div className="w-full h-80 sm:h-96 relative">
             <iframe
-              src={`https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d46797.77660232497!2d24.5200!3d43.0800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a976f62bbfdd49%3A0xa00a014cd0ea340!2zNTAyNSDQk9C-0LvQtdGG!5e0!3m2!1s${t.mapLang}!2sbg!4v1700000000000!5m2!1s${t.mapLang}!2sbg`}
+              src={`https://maps.google.com/maps?q=43.045890,24.592387&hl=${t.mapLang}&z=15&output=embed`}
               width="100%"
               height="100%"
               style={{ border: 0 }}

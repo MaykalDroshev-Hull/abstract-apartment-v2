@@ -49,7 +49,7 @@ export default function HouseAboutPage() {
         {
           stat: '100% за вас',
           title: 'Самостоятелен имот',
-          desc: 'Цялата къща за вашата компания до 14 гости.',
+          desc: 'Цялата къща за вашата компания до 15 гости.',
         },
         {
           stat: '365 дни',
@@ -57,7 +57,7 @@ export default function HouseAboutPage() {
           desc: 'Зимно джакузи, сауна и сезонен отопляем басейн.',
         },
         {
-          stat: '14+ места',
+          stat: '15+ места',
           title: 'Механа с огнище',
           desc: 'Безплатни дърва и барбекю под голям навес.',
         },
@@ -115,7 +115,7 @@ export default function HouseAboutPage() {
         {
           stat: '100% δικό σας',
           title: 'Αποκλειστική χρήση',
-          desc: 'Ολόκληρο το κτήμα για έως 14 άτομα.',
+          desc: 'Ολόκληρο το κτήμα για έως 15 άτομα.',
         },
         {
           stat: '365 ημέρες',
@@ -123,7 +123,7 @@ export default function HouseAboutPage() {
           desc: 'Ζεστό τζακούζι, σάουνα και θερμαινόμενη πισίνα.',
         },
         {
-          stat: '14+ θέσεις',
+          stat: '15+ θέσεις',
           title: 'Ταβέρνα με τζάκι',
           desc: 'Δωρεάν καυσόξυλα και στεγασμένο BBQ.',
         },
@@ -181,7 +181,7 @@ export default function HouseAboutPage() {
         {
           stat: '100% Private',
           title: 'Whole-House Only',
-          desc: 'Dedicated solely to your group of up to 14.',
+          desc: 'Dedicated solely to your group of up to 15.',
         },
         {
           stat: '365 Days',
@@ -189,7 +189,7 @@ export default function HouseAboutPage() {
           desc: 'Winter hot jacuzzi, sauna, and heated pool.',
         },
         {
-          stat: '14+ Seats',
+          stat: '15+ Seats',
           title: 'Fireside Mehana',
           desc: 'Unlimited free firewood and covered BBQ.',
         },

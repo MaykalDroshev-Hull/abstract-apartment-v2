@@ -4,10 +4,10 @@ import { buildPageMetadata, getBreadcrumbJsonLd, getHouseFaqJsonLd } from '@/app
 
 export const metadata: Metadata = buildPageMetadata({
   title: "FAQ & House Rules – Abstract Guest House Golets | Къща за гости Абстракт",
-  description: "Answers to common questions about renting Abstract Guest House: whole-house exclusivity, 14-guest capacity, check-in/out times, winter jacuzzi operation, heated pool season, free firewood, and free pet policy.",
+  description: "Answers to common questions about renting Abstract Guest House: whole-house exclusivity, 15-guest capacity, check-in/out times, winter jacuzzi operation, heated pool season, free firewood, and free pet policy.",
   path: "/house/faq",
   property: "house",
-  aiSummary: "Key House Rules & FAQs: Whole-house exclusive rental only (max 14 guests: 8–10 adults + 4 children). Check-in from 12:00 PM by arrangement, check-out by 11:00 AM. 5-seat outdoor hot jacuzzi works all winter in snow; heated outdoor pool open April–October; 3-seat infrared sauna year-round. Unlimited free firewood for mehana & BBQ. Pets stay FREE in fenced yard. Outdoor music until 22:00, indoor mehana parties all night.",
+  aiSummary: "Key House Rules & FAQs: Whole-house exclusive rental only (max 15 guests). Check-in from 12:00 PM by arrangement, check-out by 11:00 AM. Outdoor hot jacuzzi works all winter in snow; heated outdoor pool open April–October; 3-seat infrared sauna year-round. Unlimited free firewood for BBQ. Pets stay FREE in fenced yard. Outdoor music until 22:00, indoor mehana parties all night.",
   keywords: [
       "въпроси и правила Къща за гости Абстракт Голец",
       "работи ли външното джакузи през зимата",

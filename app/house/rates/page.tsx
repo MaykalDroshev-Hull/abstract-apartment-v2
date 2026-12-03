@@ -39,13 +39,13 @@ export default function HouseRatesPage() {
   const totalNights = lowSeasonNights + highSeasonNights;
   const totalPriceEur = lowSeasonNights * LOW_SEASON_PRICE + highSeasonNights * HIGH_SEASON_PRICE;
   const totalPriceBgn = Math.round(totalPriceEur * EUR_TO_BGN);
-  const perPersonPerNightEur = totalNights > 0 ? Math.round(totalPriceEur / totalNights / 14) : 0;
+  const perPersonPerNightEur = totalNights > 0 ? Math.round(totalPriceEur / totalNights / 15) : 0;
 
   const content = {
     bg: {
       eyebrow: 'ПРОЗРАЧНИ ЦЕНИ И СЕЗОНИ',
       title: 'Колко струва наемането на къщата? Цени за цялата къща',
-      subtitle: 'Самостоятелно наемане за до 14 гости — СПА зоната, отоплението и дървата са включени.',
+      subtitle: 'Самостоятелно наемане за до 15 гости — СПА зоната, отоплението и дървата са включени.',
       weekdayTitle: 'Зимен & СПА сезон',
       weekdayDays: 'Ноември – Март',
       weekdayPrice: '310 €',
@@ -53,8 +53,8 @@ export default function HouseRatesPage() {
       weekdayBgn: 'ок. 606 лв. / вечер',
       weekdayMin: 'СПА & Камина',
       weekdayBullets: [
-        'Цялата къща за до 14 гости',
-        'Горещо външно джакузи (5 места) и сауна',
+        'Цялата къща за до 15 гости',
+        'Горещо външно джакузи и сауна',
         'Камина в механата с безплатни дърва & парно',
       ],
       weekdayCta: 'Резервирай зимен престой',
@@ -78,13 +78,13 @@ export default function HouseRatesPage() {
       formatBgnSummary: (bgn: number, nights: number) =>
         `(${bgn} лв. за ${nights} ${nights === 1 ? 'нощувка' : 'нощувки'})`,
       continueWithConfig: 'Продължи с тези нощувки',
-      perPersonText: 'При 14 гости: само',
+      perPersonText: 'При 15 гости: само',
       perNight: 'на човек / вечер',
       includedBadge: 'ВКЛЮЧЕНИ УДОБСТВА В ЦЕНАТА',
       includedTitle: 'Всичко включено без доплащане',
       includedTiles: [
-        { title: 'Цялата къща', tag: 'До 14 гости' },
-        { title: 'Горещо джакузи', tag: '365 дни • 5 места' },
+        { title: 'Цялата къща', tag: 'До 15 гости' },
+        { title: 'Горещо джакузи', tag: '365 дни • Горещо' },
         { title: 'Инфрачервена сауна', tag: '3 места' },
         { title: 'Отопляем басейн', tag: 'Април – Октомври' },
         { title: 'Безплатни дърва', tag: 'Камина & барбекю' },
@@ -109,7 +109,7 @@ export default function HouseRatesPage() {
     el: {
       eyebrow: 'ΔΙΑΦΑΝΕΙΣ ΤΙΜΕΣ ΚΑΙ ΣΕΖΟΝ',
       title: 'Πόσο κοστίζει η ενοικίαση του σπιτιού; Τιμές ολόκληρου του ξενώνα',
-      subtitle: 'Αποκλειστική χρήση έως 14 άτομα — σπα, θέρμανση και καυσόξυλα περιλαμβάνονται.',
+      subtitle: 'Αποκλειστική χρήση έως 15 άτομα — σπα, θέρμανση και καυσόξυλα περιλαμβάνονται.',
       weekdayTitle: 'Χειμερινό πακέτο Spa',
       weekdayDays: 'Νοέμβριος – Μάρτιος',
       weekdayPrice: '310 €',
@@ -117,8 +117,8 @@ export default function HouseRatesPage() {
       weekdayBgn: 'περ. 606 BGN / νύχτα',
       weekdayMin: 'Σπα & Τζάκι',
       weekdayBullets: [
-        'Ολόκληρο το σπίτι έως 14 άτομα',
-        'Ζεστό εξωτερικό τζακούζι (5 θέσεων) & σάουνα',
+        'Ολόκληρο το σπίτι έως 15 άτομα',
+        'Ζεστό εξωτερικό τζακούζι & σάουνα',
         'Τζάκι στην ταβέρνα με δωρεάν ξύλα & θέρμανση',
       ],
       weekdayCta: 'Κράτηση χειμερινής διαμονής',
@@ -142,13 +142,13 @@ export default function HouseRatesPage() {
       formatBgnSummary: (bgn: number, nights: number) =>
         `(~${bgn} BGN για ${nights} ${nights === 1 ? 'νύχτα' : 'νύχτες'})`,
       continueWithConfig: 'Συνέχεια με αυτές τις νύχτες',
-      perPersonText: 'Με 14 άτομα: μόλις',
+      perPersonText: 'Με 15 άτομα: μόλις',
       perNight: 'ανά άτομο / νύχτα',
       includedBadge: 'ΠΑΡΟΧΕΣ ΠΟΥ ΠΕΡΙΛΑΜΒΑΝΟΝΤΑΙ',
       includedTitle: 'Όλα περιλαμβάνονται δωρεάν',
       includedTiles: [
-        { title: 'Ολόκληρο σπίτι', tag: 'Έως 14 άτομα' },
-        { title: 'Ζεστό τζακούζι', tag: '365 ημέρες • 5 θέσεις' },
+        { title: 'Ολόκληρο σπίτι', tag: 'Έως 15 άτομα' },
+        { title: 'Ζεστό τζακούζι', tag: '365 ημέρες • Ζεστό' },
         { title: 'Σάουνα υπερύθρων', tag: '3 θέσεις' },
         { title: 'Θερμαινόμενη πισίνα', tag: 'Απρίλιος – Οκτώβριος' },
         { title: 'Δωρεάν ξύλα', tag: 'Τζάκι & BBQ' },
@@ -173,7 +173,7 @@ export default function HouseRatesPage() {
     en: {
       eyebrow: 'TRANSPARENT SEASONAL RATES',
       title: 'What Are the Rental Rates? Whole-House Rental Pricing',
-      subtitle: 'Exclusive private estate for up to 14 guests — all spa facilities, heating, and firewood included.',
+      subtitle: 'Exclusive private estate for up to 15 guests — all spa facilities, heating, and firewood included.',
       weekdayTitle: 'Winter & Spa Season',
       weekdayDays: 'November – March',
       weekdayPrice: '310 €',
@@ -181,8 +181,8 @@ export default function HouseRatesPage() {
       weekdayBgn: 'approx. 606 BGN / night',
       weekdayMin: 'Spa & Fireplace',
       weekdayBullets: [
-        'Entire estate for up to 14 guests',
-        'Outdoor hot jacuzzi (5 seats) & infrared sauna',
+        'Entire estate for up to 15 guests',
+        'Outdoor hot jacuzzi & infrared sauna',
         'Fireside mehana tavern with free firewood & heating',
       ],
       weekdayCta: 'Book Winter Stay',
@@ -206,13 +206,13 @@ export default function HouseRatesPage() {
       formatBgnSummary: (bgn: number, nights: number) =>
         `(~${bgn} BGN for ${nights} ${nights === 1 ? 'night' : 'nights'})`,
       continueWithConfig: 'Continue with These Nights',
-      perPersonText: 'At 14 guests: only',
+      perPersonText: 'At 15 guests: only',
       perNight: 'per guest / night',
       includedBadge: 'ALL-INCLUSIVE AMENITIES',
       includedTitle: 'Included Free with Every Stay',
       includedTiles: [
-        { title: 'Whole Estate', tag: 'Up to 14 guests' },
-        { title: 'Hot Jacuzzi', tag: '365 days • 5 seats' },
+        { title: 'Whole Estate', tag: 'Up to 15 guests' },
+        { title: 'Hot Jacuzzi', tag: '365 days • Heated' },
         { title: 'Infrared Sauna', tag: '3 seats' },
         { title: 'Heated Pool', tag: 'April – October' },
         { title: 'Free Firewood', tag: 'Tavern & BBQ' },

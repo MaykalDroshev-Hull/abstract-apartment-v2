@@ -320,7 +320,7 @@ export default function HouseGettingHerePage() {
           </div>
           <div className="w-full h-80 sm:h-96 relative">
             <iframe
-              src={`https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d46797.77660232497!2d24.5200!3d43.0800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a976f62bbfdd49%3A0xa00a014cd0ea340!2zNTAyNSDQk9C-0LvQtdGG!5e0!3m2!1s${t.mapLang}!2sbg!4v1700000000000!5m2!1s${t.mapLang}!2sbg`}
+              src={`https://maps.google.com/maps?q=43.045890,24.592387&hl=${t.mapLang}&z=15&output=embed`}
               width="100%"
               height="100%"
               style={{ border: 0 }}

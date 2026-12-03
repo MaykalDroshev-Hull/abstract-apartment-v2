@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useLanguage } from '@/app/lib/translations';
+import { RoomPhotoCarousel } from './components/RoomPhotoCarousel';
 import {
   JacuzziIcon,
   SaunaIcon,
@@ -35,11 +36,64 @@ import {
   Droplets,
 } from 'lucide-react';
 
-const ROOM_IMAGES = [
-  '/Images/House/hearth-room-wide.jpg',
-  '/Images/House/large-room-wide.jpg',
-  '/Images/House/house-annex-suite-timber-trusses-bed.jpg',
-  '/Images/House/house-bedroom-revival-suite-carved-wood.jpg',
+const ROOM_IMAGE_GALLERIES: string[][] = [
+  // Стая с огнище (7311, 7315, 7319, 7320, 7323)
+  [
+    '/Images/House/house-hearth-room-wide-view.jpg',
+    '/Images/House/house-hearth-room-fireplace-nook.jpg',
+    '/Images/House/house-hearth-room-shelves-beams.jpg',
+    '/Images/House/house-hearth-room-wine-platter-hearth.jpg',
+    '/Images/House/house-hearth-room-double-bed-view.jpg',
+  ],
+  // Голяма стая (7342, 7332, 7334, 7337, 7340)
+  [
+    '/Images/House/house-large-room-full-perspective.jpg',
+    '/Images/House/house-large-room-bed-and-windows.jpg',
+    '/Images/House/house-bedroom-revival-suite-carved-wood.jpg',
+    '/Images/House/house-large-room-twin-windows-view.jpg',
+    '/Images/House/house-large-room-wardrobe-bed-wide.jpg',
+  ],
+  // Панорамна стая 1 (7373, 7375, 7376, 7377)
+  [
+    '/Images/House/house-annex-suite-timber-trusses-bed.jpg',
+    '/Images/House/house-annex-suite-glass-doors-courtyard.jpg',
+    '/Images/House/house-panoramic-room-1-stone-wall-bed.jpg',
+    '/Images/House/house-panoramic-room-1-bed-front.jpg',
+  ],
+  // Панорамна стая 2 (7383, 7384, 7385, 7386, 7388, 7389, 7390)
+  [
+    '/Images/House/house-panoramic-room-2-wide-bed-sofa.jpg',
+    '/Images/House/house-panoramic-room-2-glass-courtyard.jpg',
+    '/Images/House/house-panoramic-room-2-timber-ceiling.jpg',
+    '/Images/House/house-annex-suite-stone-wall-sofa.jpg',
+    '/Images/House/house-panoramic-room-2-bed-front.jpg',
+    '/Images/House/house-panoramic-room-2-overview-table.jpg',
+    '/Images/House/house-panoramic-room-2-corner-view.jpg',
+  ],
+];
+
+const EXTRA_AREA_GALLERIES: string[][] = [
+  // Коридорче (7343, 7346, 7347)
+  [
+    '/Images/House/house-veranda-chardak-woven-rug.jpg',
+    '/Images/House/house-corridor-doors-seating-nook.jpg',
+    '/Images/House/house-corridor-mountain-windows-view.jpg',
+  ],
+  // Отвън (7352, 7354, 7356, 7358, 7361)
+  [
+    '/Images/House/house-exterior-street-stone-wall.jpg',
+    '/Images/House/house-facade-street-stone-gate.jpg',
+    '/Images/House/house-exterior-two-story-facade.jpg',
+    '/Images/House/house-exterior-stone-facade-walkway.jpg',
+    '/Images/House/house-exterior-timber-gate-closeup.jpg',
+  ],
+  // Бани
+  [
+    '/Images/House/bathroom-vintage-brass.jpg',
+    '/Images/House/house-bathroom-floor-vintage-tiles.jpg',
+    '/Images/House/house-bathroom-modern-ensuite-vanity.jpg',
+    '/Images/House/house-bathroom-panoramic-room-2.jpg',
+  ],
 ];
 
 export default function HouseDetailsPage() {
@@ -50,8 +104,8 @@ export default function HouseDetailsPage() {
     bg: {
       eyebrow: 'КЪЩА ЗА ГОСТИ АБСТРАКТ • С. ГОЛЕЦ',
       title: 'Пространство, комфорт и балканджийски уют',
-      subtitle: 'Самостоятелна възрожденска къща със СПА зона, механа и ограден двор за до 14 гости.',
-      capacityBadge: 'До 14 гости',
+      subtitle: 'Самостоятелна възрожденска къща със СПА зона, механа и ограден двор за до 15 гости.',
+      capacityBadge: 'До 15 гости',
       wholeHouseBadge: '100% самостоятелно наемане',
       heroAlts: [
         'Възрожденска фасада на Къща за гости Абстракт в с. Голец с остъклен чардак, ограден зелен двор и отопляем открит басейн',
@@ -66,14 +120,14 @@ export default function HouseDetailsPage() {
         'Панорамна стая 2 в Къща за гости Абстракт – уютна спалня с директен излаз към слънчевия чардак и автентични дървени рафтове',
       ],
       detailStripAlts: [
-        'Кът за отдих с люлеещ се стол върху овча кожа пред автентичното каменно огнище',
-        'Оригинални тъмни дървени тавански греди, старинна резбована ракла и масивен гардероб',
-        'Баня в ретро възрожденски стил с релефни бронзови плочки, орнаментирано месингово огледало и душ',
+        'Остъклено коридорче с пъстра тъкана черга, масичка за кафе и изглед към планината',
+        'Външна фасада на Къща за гости Абстракт в с. Голец с каменна зидария, ограда и дървена порта',
+        'Ретро и модерни бани в Къща за гости Абстракт с душ и каменни акценти',
       ],
       detailStripCaptions: [
-        'Кът край огнището',
-        'Възрожденски греди и ракла',
-        'Ретро месингова баня',
+        'Коридорче',
+        'Отвън',
+        'Бани',
       ],
       tavernAlts: [
         'Автентично каменно огнище с висящо котле и дървени полици с керамика в Къща за гости Абстракт',
@@ -104,7 +158,7 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'На етажа',
-          features: ['Автентично огнище', 'Панорамна тераса', 'Климатик', 'Смарт ТВ & Wi-Fi'],
+          features: ['Автентично огнище', 'Панорамна тераса', 'Централно парно', 'Бърз Wi-Fi'],
         },
         {
           name: 'Голяма стая',
@@ -112,7 +166,7 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'На етажа',
-          features: ['Голяма площ', 'Планинска тераса', 'Климатик', 'Смарт ТВ & Wi-Fi'],
+          features: ['Голяма площ', 'Планинска тераса', 'Централно парно', 'Бърз Wi-Fi'],
         },
         {
           name: 'Панорамна стая 1',
@@ -120,7 +174,7 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'Собствена',
-          features: ['Изглед басейн & двор', 'Климатик', 'Сателитна Смарт ТВ', 'Wi-Fi'],
+          features: ['Изглед басейн & двор', 'Климатик', 'Излаз към двора', 'Бърз Wi-Fi'],
         },
         {
           name: 'Панорамна стая 2',
@@ -128,15 +182,16 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'Собствена',
-          features: ['Излаз към чардака', 'Изглед басейн', 'Климатик', 'Смарт ТВ & Wi-Fi'],
+          features: ['Изглед басейн & двор', 'Климатик', 'Излаз към двора', 'Бърз Wi-Fi'],
         },
       ],
-      tavernBadge: 'Механа с камина',
-      tavernFloatingTag: '14+ места • Безплатни дърва',
+      tavernBadge: 'Механа с камина на пелети',
+      tavernFloatingTag: '15+ места • Смарт ТВ & Камина',
       tavernTitle: 'Традиционна механа за цялата компания',
-      tavernText: 'Широка трапезария с каменно огнище, музика без вечерен час и собствена баня.',
+      tavernText: 'Широка трапезария с камина на пелети, Смарт телевизор, музика без вечерен час и собствена баня.',
       tavernPills: [
-        'Камина с безплатни дърва',
+        'Камина на пелети',
+        'Смарт телевизор',
         'Bluetooth парти колонка',
         'Собствен санитарен възел',
       ],
@@ -153,7 +208,7 @@ export default function HouseDetailsPage() {
       spaTitle: 'Целогодишен СПА и градински оазис',
       spaItems: [
         {
-          stat: '365 дни • 5 места',
+          stat: '365 дни • Горещо',
           title: 'Външно горещо джакузи',
           desc: 'Постоянно топла вода на открито, включително сред зимен сняг.',
         },
@@ -168,9 +223,9 @@ export default function HouseDetailsPage() {
           desc: 'Кристална вода, каменна тераса и шезлонги за слънчеви бани.',
         },
         {
-          stat: '14+ места • Навес',
+          stat: '15+ места • Навес',
           title: 'Барбекю и външна трапезария',
-          desc: 'Пещ на дърва, електрическа скара и голяма маса под покрит чардак.',
+          desc: 'Барбекю на дърва, ел. скара, Смарт ТВ и голяма маса под покрит навес.',
         },
         {
           stat: '1000+ кв.м • Сигурен',
@@ -183,7 +238,7 @@ export default function HouseDetailsPage() {
         { badge: 'Автоматично', label: 'Пелетно парно', desc: 'Топлина във всяка стая през зимата' },
         { badge: 'Бърз обхват', label: 'Високоскоростен Wi-Fi', desc: 'В къщата и двора за хоумофис' },
         { badge: 'Лятна прохлада', label: 'Климатизация', desc: 'Индивидуален контрол по стаите' },
-        { badge: 'Сателитна ТВ', label: 'Смарт телевизори', desc: 'Във всички спални и механата' },
+        { badge: 'Механа & BBQ', label: 'Смарт телевизори', desc: 'В механата и барбекю навеса' },
         { badge: 'За празници', label: 'Bluetooth колонка', desc: 'Озвучаване в закритата механа' },
         { badge: 'Пред входа', label: '4 паркоместа', desc: 'Асфалтов достъп до самата порта' },
         { badge: '0 € такса', label: 'Домашни любимци', desc: 'Добре дошли в оградения двор' },
@@ -197,8 +252,8 @@ export default function HouseDetailsPage() {
     el: {
       eyebrow: 'ΞΕΝΩΝΑΣ ABSTRACT • ΧΩΡΙΟ ΓΚΟΛΕΤΣ',
       title: 'Χώρος, άνεση και αυθεντική φιλοξενία',
-      subtitle: 'Αποκλειστική ενοικίαση παραδοσιακού ξενώνα με σπα, ταβέρνα και κήπο για έως 14 άτομα.',
-      capacityBadge: 'Έως 14 άτομα',
+      subtitle: 'Αποκλειστική ενοικίαση παραδοσιακού ξενώνα με σπα, ταβέρνα και κήπο για έως 15 άτομα.',
+      capacityBadge: 'Έως 15 άτομα',
       wholeHouseBadge: '100% αποκλειστική χρήση',
       heroAlts: [
         'Παραδοσιακή πρόσοψη του Ξενώνα Abstract στο Γκόλετς με ξύλινη βεράντα, καταπράσινο κήπο και θερμαινόμενη πισίνα',
@@ -213,14 +268,14 @@ export default function HouseDetailsPage() {
         'Πανοραμικό δωμάτιο 2 στον Ξενώνα Abstract – άνετο υπνοδωμάτιο με άμεση πρόσβαση στην ηλιόλουστη βεράντα',
       ],
       detailStripAlts: [
-        'Γωνιά χαλάρωσης με κουνιστή πολυθρόνα πάνω σε προβιά δίπλα στο παραδοσιακό τζάκι',
-        'Αυθεντικά σκούρα ξύλινα δοκάρια οροφής, ξυλόγλυπτη κασέλα και παραδοσιακή ντουλάπα',
-        'Μπάνιο σε ρετρό παραδοσιακό στυλ με ανάγλυφα πλακάκια, μπρούτζινο καθρέφτη και ντους',
+        'Κλειστός διάδρομος με παραδοσιακό υφαντό χαλί, γωνιά καφέ και θέα στο βουνό',
+        'Εξωτερική πρόσοψη του Ξενώνα Abstract στο Γκόλετς με πέτρινη τοιχοποιία και ξύλινη πύλη',
+        'Ρετρό και μοντέρνα μπάνια στον Ξενώνα Abstract με ντους και πέτρινες λεπτομέρειες',
       ],
       detailStripCaptions: [
-        'Γωνιά δίπλα στο τζάκι',
-        'Αυθεντικά ξύλινα δοκάρια',
-        'Ρετρό μπρούτζινο μπάνιο',
+        'Διάδρομος',
+        'Εξωτερικό',
+        'Μπάνια',
       ],
       tavernAlts: [
         'Παραδοσιακό πέτρινο τζάκι με χάλκινο καζάνι και ξύλινα ράφια στον Ξενώνα Abstract',
@@ -251,7 +306,7 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'Ορόφου',
-          features: ['Παραδοσιακό τζάκι', 'Βεράντα βουνού', 'Κλιματισμός', 'Smart TV & Wi-Fi'],
+          features: ['Παραδοσιακό τζάκι', 'Βεράντα βουνού', 'Κεντρική θέρμανση', 'Γρήγορο Wi-Fi'],
         },
         {
           name: 'Μεγάλο δωμάτιο',
@@ -259,7 +314,7 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'Ορόφου',
-          features: ['Μεγάλη άνεση', 'Βεράντα με θέα', 'Κλιματισμός', 'Smart TV & Wi-Fi'],
+          features: ['Μεγάλη άνεση', 'Βεράντα με θέα', 'Κεντρική θέρμανση', 'Γρήγορο Wi-Fi'],
         },
         {
           name: 'Πανοραμικό δωμάτιο 1',
@@ -267,7 +322,7 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'Ιδιωτικό',
-          features: ['Θέα πισίνα & κήπο', 'Κλιματισμός', 'Smart TV', 'Wi-Fi'],
+          features: ['Θέα πισίνα & κήπο', 'Κλιματισμός', 'Έξοδος στον κήπο', 'Γρήγορο Wi-Fi'],
         },
         {
           name: 'Πανοραμικό δωμάτιο 2',
@@ -275,15 +330,16 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'Ιδιωτικό',
-          features: ['Πρόσβαση σε χαγιάτι', 'Θέα πισίνα', 'Κλιματισμός', 'Smart TV & Wi-Fi'],
+          features: ['Θέα πισίνα & κήπο', 'Κλιματισμός', 'Έξοδος στον κήπο', 'Γρήγορο Wi-Fi'],
         },
       ],
-      tavernBadge: 'Ταβέρνα με τζάκι',
-      tavernFloatingTag: '14+ θέσεις • Δωρεάν ξύλα',
+      tavernBadge: 'Ταβέρνα με τζάκι πέλλετ',
+      tavernFloatingTag: '15+ θέσεις • Smart TV & Τζάκι',
       tavernTitle: 'Παραδοσιακή ταβέρνα για όλη την παρέα',
-      tavernText: 'Μεγάλη τραπεζαρία με πέτρινο τζάκι, μουσική χωρίς ωράριο και ιδιωτικό μπάνιο.',
+      tavernText: 'Μεγάλη τραπεζαρία με τζάκι πέλλετ, Smart TV, μουσική χωρίς ωράριο και ιδιωτικό μπάνιο.',
       tavernPills: [
-        'Τζάκι με δωρεάν ξύλα',
+        'Τζάκι πέλλετ',
+        'Smart TV',
         'Ηχείο Bluetooth',
         'Δικό της μπάνιο',
       ],
@@ -300,7 +356,7 @@ export default function HouseDetailsPage() {
       spaTitle: 'Σπα και κήπος όλο τον χρόνο',
       spaItems: [
         {
-          stat: '365 ημέρες • 5 θέσεις',
+          stat: '365 ημέρες • Ζεστό',
           title: 'Εξωτερικό ζεστό τζακούζι',
           desc: 'Σταθερά ζεστό νερό όλο τον χρόνο, ακόμη και στο χιόνι.',
         },
@@ -315,9 +371,9 @@ export default function HouseDetailsPage() {
           desc: 'Κρυστάλλινα νερά, πέτρινη βεράντα και ξαπλώστρες.',
         },
         {
-          stat: '14+ θέσεις • Στέγαστρο',
+          stat: '15+ θέσεις • Στέγαστρο',
           title: 'Μπάρμπεκιου & τραπεζαρία',
-          desc: 'Ψησταριά με ξύλα, ηλεκτρική σχάρα και μεγάλο τραπέζι έξω.',
+          desc: 'Ψησταριά με ξύλα, ηλεκτρική σχάρα, Smart TV και μεγάλο τραπέζι έξω.',
         },
         {
           stat: '1.000+ τ.μ. • Ασφαλής',
@@ -330,7 +386,7 @@ export default function HouseDetailsPage() {
         { badge: 'Αυτόματη', label: 'Θέρμανση πέλλετ', desc: 'Ζεστασιά σε όλο το σπίτι τον χειμώνα' },
         { badge: 'Υψηλή ταχύτητα', label: 'Γρήγορο Wi-Fi', desc: 'Σε όλα τα δωμάτια και τον κήπο' },
         { badge: 'Δροσιά', label: 'Κλιματισμός', desc: 'Σε υπνοδωμάτια και κοινόχρηστους χώρους' },
-        { badge: 'Δορυφορική', label: 'Smart TV', desc: 'Σε κάθε δωμάτιο και στην ταβέρνα' },
+        { badge: 'Ταβέρνα & BBQ', label: 'Smart TV', desc: 'Στην ταβέρνα και στο στεγασμένο BBQ' },
         { badge: 'Για πάρτι', label: 'Ηχείο Bluetooth', desc: 'Μουσική στην εσωτερική ταβέρνα' },
         { badge: 'Στην είσοδο', label: '4 θέσεις στάθμευσης', desc: 'Άμεση πρόσβαση από άσφαλτο' },
         { badge: '0 € χρέωση', label: 'Κατοικίδια δωρεάν', desc: 'Ευπρόσδεκτα στον ασφαλή κήπο' },
@@ -344,8 +400,8 @@ export default function HouseDetailsPage() {
     en: {
       eyebrow: 'ABSTRACT GUEST HOUSE • GOLETS VILLAGE',
       title: 'Space, Comfort & Balkan Mountain Charm',
-      subtitle: 'Exclusive whole-house Revival estate with private spa, fireplace tavern, and fenced garden for up to 14 guests.',
-      capacityBadge: 'Up to 14 guests',
+      subtitle: 'Exclusive whole-house Revival estate with private spa, fireplace tavern, and fenced garden for up to 15 guests.',
+      capacityBadge: 'Up to 15 guests',
       wholeHouseBadge: '100% Exclusive Whole House',
       heroAlts: [
         'Bulgarian Revival facade of Guest House Abstract in Golets with glazed timber veranda, enclosed green lawn, and heated outdoor pool',
@@ -360,14 +416,14 @@ export default function HouseDetailsPage() {
         'Panoramic Room 2 at Guest House Abstract – cozy bedroom opening onto the sunlit veranda framed by antique wooden shelves',
       ],
       detailStripAlts: [
-        'Fireside reading corner with cushioned wooden rocking chair on sheepskin beside the open clay hearth',
-        'Original dark timber ceiling beams, carved antique wooden chest, and solid wood wardrobe',
-        'Vintage Revival-style bathroom featuring embossed bronze tiles, ornate antique brass mirror, and walk-in shower',
+        'Glazed upper corridor with traditional woven Bulgarian rug, coffee nook, and mountain windows',
+        'Exterior stone masonry facade and solid timber village gate of Abstract Guest House in Golets',
+        'Vintage Revival and modern en-suite bathrooms with rain showers and natural stone accents',
       ],
       detailStripCaptions: [
-        'Fireside Reading Corner',
-        'Original Revival Timber Beams',
-        'Vintage Brass Bathroom',
+        'Hallway & Veranda',
+        'Exterior & Gate',
+        'Bathrooms',
       ],
       tavernAlts: [
         'Authentic stone hearth with hanging iron cauldron and carved wooden pottery shelves at Guest House Abstract',
@@ -398,7 +454,7 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'Floor Bath',
-          features: ['Authentic hearth', 'Mountain terrace', 'Air conditioning', 'Smart TV & Wi-Fi'],
+          features: ['Authentic hearth', 'Mountain terrace', 'Central heating', 'Fast Wi-Fi'],
         },
         {
           name: 'Large Room',
@@ -406,7 +462,7 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'Floor Bath',
-          features: ['Spacious footprint', 'Mountain terrace', 'Air conditioning', 'Smart TV & Wi-Fi'],
+          features: ['Spacious footprint', 'Mountain terrace', 'Central heating', 'Fast Wi-Fi'],
         },
         {
           name: 'Panoramic Room 1',
@@ -414,7 +470,7 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'En-Suite',
-          features: ['Pool & garden view', 'Air conditioning', 'Satellite Smart TV', 'Wi-Fi'],
+          features: ['Pool & garden view', 'Air conditioning', 'Direct yard access', 'Fast Wi-Fi'],
         },
         {
           name: 'Panoramic Room 2',
@@ -422,15 +478,16 @@ export default function HouseDetailsPage() {
           guestsVal: '3–4',
           bedsVal: '2 + 2',
           bathVal: 'En-Suite',
-          features: ['Veranda access', 'Pool & garden view', 'Air conditioning', 'Smart TV & Wi-Fi'],
+          features: ['Pool & garden view', 'Air conditioning', 'Direct yard access', 'Fast Wi-Fi'],
         },
       ],
-      tavernBadge: 'Tavern with Fireplace',
-      tavernFloatingTag: '14+ Seats • Free Firewood',
+      tavernBadge: 'Tavern with Pellet Fireplace',
+      tavernFloatingTag: '15+ Seats • Smart TV & Fireplace',
       tavernTitle: 'Traditional Balkan Tavern (Mehana)',
-      tavernText: 'Communal timber dining hall with a stone wood fireplace, no indoor curfew, and private guest bath.',
+      tavernText: 'Communal timber dining hall with a pellet fireplace, Smart TV, no indoor curfew, and private guest bath.',
       tavernPills: [
-        'Fireplace + Free Logs',
+        'Pellet Fireplace',
+        'Smart TV',
         'Bluetooth Party Speaker',
         'Dedicated Guest Bath',
       ],
@@ -447,7 +504,7 @@ export default function HouseDetailsPage() {
       spaTitle: 'Four-Season Spa & Private Grounds',
       spaItems: [
         {
-          stat: '365 Days • 5 Seats',
+          stat: '365 Days • Heated',
           title: 'Outdoor Hot Jacuzzi',
           desc: 'Constant hot water year-round, including snowy winter nights.',
         },
@@ -462,9 +519,9 @@ export default function HouseDetailsPage() {
           desc: 'Sunlit turquoise water, stone deck, and poolside loungers.',
         },
         {
-          stat: '14+ Seats • Covered',
+          stat: '15+ Seats • Covered',
           title: 'Stone BBQ & Dining Patio',
-          desc: 'Wood grill, electric grill, and dining table under timber beams.',
+          desc: 'Wood grill, electric grill, Smart TV, and dining table under timber beams.',
         },
         {
           stat: '1,000+ sq.m • Fenced',
@@ -477,7 +534,7 @@ export default function HouseDetailsPage() {
         { badge: 'Automated', label: 'Pellet Heating', desc: 'Toasty central warmth in every room' },
         { badge: 'Remote-Ready', label: 'High-Speed Wi-Fi', desc: 'Full house and courtyard coverage' },
         { badge: 'Summer Cool', label: 'Air Conditioning', desc: 'Climate units in bedrooms & living' },
-        { badge: 'Satellite TV', label: 'Smart TVs', desc: 'In every bedroom and the mehana' },
+        { badge: 'Tavern & BBQ', label: 'Smart TVs', desc: 'In the mehana tavern and BBQ pavilion' },
         { badge: 'Celebrations', label: 'Bluetooth Speaker', desc: 'Party sound system for the tavern' },
         { badge: 'At the Gate', label: '4 Free Parking Spots', desc: 'Paved asphalt right to the door' },
         { badge: '0 € Fee', label: 'Pets Stay Free', desc: 'Full run of the fenced garden' },
@@ -621,27 +678,13 @@ export default function HouseDetailsPage() {
                   key={idx}
                   className="bg-white/80 backdrop-blur-xs rounded-2xl border border-zinc-300/80 overflow-hidden shadow-xs hover:border-[#5B7A3A]/40 transition-colors"
                 >
-                  <div className="relative h-60 w-full">
-                    <Image
-                      src={ROOM_IMAGES[idx] || ROOM_IMAGES[0]}
-                      alt={t.roomAlts[idx] || room.name}
-                      fill
-                      className="object-cover"
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                    />
-                    <div
-                      className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent"
-                      aria-hidden="true"
-                    />
-                    <div className="absolute bottom-3.5 left-4 right-4">
-                      <p className="text-xs font-medium text-white/85 mb-0.5">
-                        {room.badge}
-                      </p>
-                      <h3 className="text-xl md:text-2xl font-serif font-bold text-white text-balance drop-shadow-xs">
-                        {room.name}
-                      </h3>
-                    </div>
-                  </div>
+                  <RoomPhotoCarousel
+                    images={ROOM_IMAGE_GALLERIES[idx] || ROOM_IMAGE_GALLERIES[0]}
+                    altBase={t.roomAlts[idx] || room.name}
+                    badge={room.badge}
+                    title={room.name}
+                    heightClass="h-64 sm:h-72"
+                  />
 
                   <div className="p-5">
                     {/* Unified Mathematical Spec Strip (No Box-in-a-Box) */}
@@ -677,31 +720,20 @@ export default function HouseDetailsPage() {
               ))}
             </div>
 
-            {/* Interior Craft & Vintage Bathroom Detail Strip */}
+            {/* Corridor, Exterior & Bathrooms Interactive Carousels */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-5 pt-3">
-              {[
-                '/Images/House/hearth-room-rocking-chair.jpg',
-                '/Images/House/large-room-ceiling-beams-wardrobe.jpg',
-                '/Images/House/bathroom-vintage-brass.jpg',
-              ].map((src, idx) => (
+              {EXTRA_AREA_GALLERIES.map((gallery, idx) => (
                 <div
-                  key={src}
-                  className="relative h-60 rounded-2xl overflow-hidden border border-zinc-300/80 shadow-xs"
+                  key={idx}
+                  className="rounded-2xl overflow-hidden border border-zinc-300/80 shadow-xs"
                 >
-                  <Image
-                    src={src}
-                    alt={t.detailStripAlts[idx]}
-                    fill
-                    className="object-cover"
-                    sizes="(max-width: 768px) 100vw, 33vw"
+                  <RoomPhotoCarousel
+                    images={gallery}
+                    altBase={t.detailStripAlts[idx]}
+                    title={t.detailStripCaptions[idx]}
+                    heightClass="h-60 sm:h-64"
+                    compactCaption
                   />
-                  <div
-                    className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"
-                    aria-hidden="true"
-                  />
-                  <span className="absolute bottom-3 left-3.5 px-3 py-1 rounded-lg text-xs font-semibold bg-black/60 backdrop-blur-md text-white">
-                    {t.detailStripCaptions[idx]}
-                  </span>
                 </div>
               ))}
             </div>

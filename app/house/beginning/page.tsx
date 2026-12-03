@@ -36,7 +36,7 @@ export default function HouseBeginningPage() {
       eyebrow: 'НАШАТА ИСТОРИЯ • В НАЧАЛОТО',
       title: 'В началото: Как възродихме духа на една вековна възрожденска къща',
       subtitle:
-        'Пътят от изоставена каменна постройка с вековен чардак и стени от плет и кал до топъл съвременен дом за 14 гости със СПА зона и отопляем басейн.',
+        'Пътят от изоставена каменна постройка с вековен чардак и стени от плет и кал до топъл съвременен дом за 15 гости със СПА зона и отопляем басейн.',
       coreQuestion: 'Каква е историята зад реставрацията на Къща за гости „Абстракт“?',
       coreAnswer:
         'Къща за гости „Абстракт“ в с. Голец възниква от любовта към автентичната българска възрожденска архитектура. Вместо събаряне и бърз новостроеж, ние избрахме трудната реставрация: ръчно разкриване на вековните каменни основи, съхраняване на оригиналния плет и кал и вграждане на модерни удобства — джакузи, басейн и сауна — без да отнемем душата на къщата.',
@@ -69,7 +69,7 @@ export default function HouseBeginningPage() {
           question: 'Как се превърна приземното пространство в днешната механа?',
           snippet:
             'Чрез месеци на упорит ръчен труд тонове пръст, камъни и строителни наслоявания бяха изнесени от приземието, разкривайки могъщите метър дебели носещи каменни основи.',
-          body: 'Никаква тежка механизация не можеше да влезе вътре без риск за вековната конструкция. Количка по количка разчистихме долния етаж. Точно тук, сред суровия камък, се роди идеята за днешната механа с огнище — мястото, където компании до 14 души празнуват на топло край живия огън.',
+          body: 'Никаква тежка механизация не можеше да влезе вътре без риск за вековната конструкция. Количка по количка разчистихме долния етаж. Точно тук, сред суровия камък, се роди идеята за днешната механа с огнище — мястото, където компании до 15 души празнуват на топло край живия огън.',
           image: '/Images/House/house-beginning-ground-floor-excavation.jpg',
           imageAlt: 'Ръчно изкопаване и разчистване на приземния етаж и разкриване на каменните основи',
           highlightBadge: '1-метрови каменни основи',
@@ -109,9 +109,9 @@ export default function HouseBeginningPage() {
       ],
       afterHeading: 'Днес (Сега)',
       afterItems: [
-        '4 просторни спални за до 14 гости (8–10 възрастни + 4 деца)',
+        '4 просторни спални за до 15 гости',
         'Механа с действаща камина, барбекю и оборудвана кухня',
-        'Целогодишно горещо външно джакузи (5 места) и сауна',
+        'Целогодишно горещо външно джакузи и сауна',
         'Отопляем открит басейн (април – октомври) в зелен двор',
         'Локално парно на пелети, 4 бани, Wi-Fi и паркинг',
       ],
@@ -127,7 +127,7 @@ export default function HouseBeginningPage() {
       eyebrow: 'Η ΙΣΤΟΡΙΑ ΜΑΣ • ΣΤΗΝ ΑΡΧΗ',
       title: 'Στην Αρχή: Πώς αναγεννήσαμε ένα παραδοσιακό σπίτι του 19ου αιώνα',
       subtitle:
-        'Το ταξίδι από ένα εγκαταλελειμμένο πέτρινο κτίσμα με αυθεντική βεράντα και τοίχους από πηλό και κλαδιά σε ένα πολυτελές καταφύγιο 14 ατόμων με σπα και πισίνα.',
+        'Το ταξίδι από ένα εγκαταλελειμμένο πέτρινο κτίσμα με αυθεντική βεράντα και τοίχους από πηλό και κλαδιά σε ένα πολυτελές καταφύγιο 15 ατόμων με σπα και πισίνα.',
       coreQuestion: 'Ποια είναι η ιστορία πίσω από την αναπαλαίωση του Ξενώνα Abstract;',
       coreAnswer:
         'Ο Ξενώνας Abstract στο Γκόλετς γεννήθηκε από την αγάπη για την παραδοσιακή αρχιτεκτονική της βουλγαρικής αναγέννησης. Αντί να κατεδαφίσουμε, επιλέξαμε τη δύσκολη αναπαλαίωση: χειρωνακτική αποκάλυψη των πέτρινων θεμελίων, διατήρηση των αυθεντικών υλικών και προσθήκη σύγχρονων ανέσεων (τζακούζι, πισίνα, σάουνα).',
@@ -160,7 +160,7 @@ export default function HouseBeginningPage() {
           question: 'Πώς δημιουργήθηκε η παραδοσιακή ταβέρνα;',
           snippet:
             'Με επίμονη χειρωνακτική εργασία μηνών, απομακρύνθηκαν τόνοι χωμάτων, αποκαλύπτοντας τα τεράστια πέτρινα θεμέλια πάχους ενός μέτρου.',
-          body: 'Καρότσι-καρότσι καθαρίστηκε το ισόγειο χωρίς βαριά μηχανήματα. Ακριβώς εκεί γεννήθηκε η ιδέα της σημερινής ταβέρνας με το τζάκι, όπου παρέες έως 14 ατόμων γλεντούν δίπλα στη φωτιά.',
+          body: 'Καρότσι-καρότσι καθαρίστηκε το ισόγειο χωρίς βαριά μηχανήματα. Ακριβώς εκεί γεννήθηκε η ιδέα της σημερινής ταβέρνας με το τζάκι, όπου παρέες έως 15 ατόμων γλεντούν δίπλα στη φωτιά.',
           image: '/Images/House/house-beginning-ground-floor-excavation.jpg',
           imageAlt: 'Χειρωνακτικός καθαρισμός του ισογείου και αποκάλυψη των θεμελίων',
           highlightBadge: 'Πέτρινα θεμέλια πάχους 1 μέτρου',
@@ -200,9 +200,9 @@ export default function HouseBeginningPage() {
       ],
       afterHeading: 'Σήμερα (Μετά)',
       afterItems: [
-        '4 ευρύχωρα υπνοδωμάτια για έως 14 άτομα (8–10 ενήλικες + 4 παιδιά)',
+        '4 ευρύχωρα υπνοδωμάτια για έως 15 άτομα',
         'Παραδοσιακή ταβέρνα με τζάκι, BBQ και πλήρη κουζίνα',
-        'Ζεστό εξωτερικό τζακούζι 365 ημερών (5 θέσεων) και σάουνα',
+        'Ζεστό εξωτερικό τζακούζι 365 ημερών και σάουνα',
         'Θερμαινόμενη εξωτερική πισίνα (Απρίλιος – Οκτώβριος)',
         'Αυτόνομη θέρμανση πέλλετ, 4 μπάνια, Wi-Fi και ιδιωτικό πάρκινγκ',
       ],
@@ -218,7 +218,7 @@ export default function HouseBeginningPage() {
       eyebrow: 'OUR HERITAGE • IN THE BEGINNING',
       title: 'In the Beginning: How We Revived a 19th-Century Bulgarian Estate',
       subtitle:
-        'The journey from an abandoned stone-and-timber homestead with wattle-and-daub walls to a four-season mountain retreat for 14 guests with spa and heated pool.',
+        'The journey from an abandoned stone-and-timber homestead with wattle-and-daub walls to a four-season mountain retreat for 15 guests with spa and heated pool.',
       coreQuestion: 'What is the restoration story behind Abstract Guest House?',
       coreAnswer:
         'Abstract Guest House in Golets was born from a deep reverence for authentic Bulgarian Revival architecture. Rather than demolishing the historic structure, we undertook a painstaking stone-by-stone restoration: hand-excavating massive stone foundations, preserving original wattle-and-daub walls, and integrating four-season spa luxuries (jacuzzi, pool, sauna) without sacrificing historic soul.',
@@ -291,9 +291,9 @@ export default function HouseBeginningPage() {
       ],
       afterHeading: 'Today (After)',
       afterItems: [
-        '4 spacious bedrooms accommodating up to 14 guests (8–10 adults + 4 children)',
+        '4 spacious bedrooms accommodating up to 15 guests',
         'Traditional mehana tavern with open fireplace, BBQ, and chef’s kitchen',
-        'Year-round 5-seater outdoor hot jacuzzi (works in snow) and sauna',
+        'Year-round outdoor hot jacuzzi (works in snow) and sauna',
         'Heated outdoor pool (April – October) in 1,000+ sqm enclosed lawn',
         'Automated pellet central heating, 4 modern bathrooms, Wi-Fi & parking',
       ],

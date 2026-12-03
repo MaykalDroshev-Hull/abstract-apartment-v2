@@ -140,7 +140,7 @@ function ReserveFormInner() {
         eyebrow: 'Директна резервация',
         title: 'Резервирайте Къща за гости „Абстракт“',
         subtitle:
-          'Отдава се самостоятелно само цялата къща за групи до 14 души. Изберете дати, прегледайте калкулацията и изпратете запитване за директно потвърждение от собствениците.',
+          'Отдава се самостоятелно само цялата къща за групи до 15 души. Изберете дати, прегледайте калкулацията и изпратете запитване за директно потвърждение от собствениците.',
         summaryImageAlt:
           'Възрожденска фасада на Къща за гости „Абстракт“ в с. Голец с чардак, двор и открит отопляем басейн',
         step1Title: 'Дати и брой гости',
@@ -168,7 +168,7 @@ function ReserveFormInner() {
         submitBtn: 'Изпрати резервация за потвърждение',
         summaryTitle: 'Обобщение на престоя',
         wholeHouseText: 'Къща за гости „Абстракт“ • Цялата къща',
-        capacityText: 'Самостоятелно наемане до 14 гости (4 спални)',
+        capacityText: 'Самостоятелно наемане до 15 гости (4 спални)',
         pricingText: 'Ноември–Март 310 € / Април–Октомври 360 € на вечер',
         totalNightsLabel: 'Общо нощувки',
         formatNights: (n: number) => (n === 1 ? '1 нощувка' : `${n} нощувки`),
@@ -199,7 +199,7 @@ function ReserveFormInner() {
         eyebrow: 'Απευθείας κράτηση',
         title: 'Κράτηση Ξενώνα Abstract',
         subtitle:
-          'Αποκλειστική ενοικίαση ολόκληρου του σπιτιού για παρέες έως 14 άτομα. Επιλέξτε ημερομηνίες, δείτε τον υπολογισμό κόστους και στείλτε αίτημα για άμεση επιβεβαίωση.',
+          'Αποκλειστική ενοικίαση ολόκληρου του σπιτιού για παρέες έως 15 άτομα. Επιλέξτε ημερομηνίες, δείτε τον υπολογισμό κόστους και στείλτε αίτημα για άμεση επιβεβαίωση.',
         summaryImageAlt:
           'Πρόσοψη του Ξενώνα Abstract στο Γκόλετς με βεράντα, κήπο και πισίνα',
         step1Title: 'Ημερομηνίες και επισκέπτες',
@@ -227,7 +227,7 @@ function ReserveFormInner() {
         submitBtn: 'Αποστολή κράτησης',
         summaryTitle: 'Σύνοψη κράτησης',
         wholeHouseText: 'Ξενώνας Abstract • Ολόκληρο το σπίτι',
-        capacityText: 'Έως 14 άτομα (4 υπνοδωμάτια)',
+        capacityText: 'Έως 15 άτομα (4 υπνοδωμάτια)',
         pricingText: 'Νοέμβριος–Μάρτιος 310 € / Απρίλιος–Οκτώβριος 360 € ανά βράδυ',
         totalNightsLabel: 'Σύνολο διανυκτερεύσεων',
         formatNights: (n: number) => (n === 1 ? '1 διανυκτέρευση' : `${n} διανυκτερεύσεις`),
@@ -258,7 +258,7 @@ function ReserveFormInner() {
         eyebrow: 'Direct reservation',
         title: 'Book Abstract Guest House',
         subtitle:
-          'Exclusive whole-house rental for your group of up to 14 guests. Select your dates, review the live breakdown, and reserve directly with the owners.',
+          'Exclusive whole-house rental for your group of up to 15 guests. Select your dates, review the live breakdown, and reserve directly with the owners.',
         summaryImageAlt:
           'Bulgarian Revival facade of Guest House Abstract in Golets with glazed veranda, enclosed garden, and heated outdoor pool',
         step1Title: 'Dates & Guest Count',
@@ -286,7 +286,7 @@ function ReserveFormInner() {
         submitBtn: 'Send Reservation Request',
         summaryTitle: 'Booking Summary',
         wholeHouseText: 'Abstract Guest House • Entire Estate',
-        capacityText: 'Exclusive capacity up to 14 guests (4 bedrooms)',
+        capacityText: 'Exclusive capacity up to 15 guests (4 bedrooms)',
         pricingText: 'Nov–Mar 310 € / Apr–Oct 360 € per night',
         totalNightsLabel: 'Total Nights',
         formatNights: (n: number) => (n === 1 ? '1 night' : `${n} nights`),
@@ -451,7 +451,7 @@ function ReserveFormInner() {
                           onChange={(e) => setAdults(parseInt(e.target.value, 10))}
                           className="w-full px-4 py-3 rounded-xl border border-zinc-300/90 text-sm font-medium text-zinc-900 bg-white focus:outline-none focus:border-[#5B7A3A] focus:ring-1 focus:ring-[#5B7A3A] transition-colors"
                         >
-                          {[...Array(11)].map((_, i) => (
+                          {[...Array(16)].map((_, i) => (
                             <option key={i} value={i}>
                               {t.formatAdults(i)}
                             </option>

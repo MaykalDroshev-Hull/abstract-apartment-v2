@@ -36,8 +36,8 @@ export function buildPageMetadata({
       ? {
         'geo.region': 'BG-11',
         'geo.placename': 'Golets, Ugarchin, Lovech, Bulgaria',
-        'geo.position': '43.0800;24.5200',
-        ICBM: '43.0800, 24.5200',
+        'geo.position': '43.045890;24.592387',
+        ICBM: '43.045890, 24.592387',
         'ai:entity':
           'Abstract Guest House (Къща за гости „Абстракт“) – Private Balkan Spa Villa in Golets, Lovech Province, Bulgaria',
         'ai:booking-url': `${SITE_URL}/house/reserve`,
@@ -307,20 +307,20 @@ export function getHouseLodgingJsonLd(): Record<string, unknown> {
     ],
     slogan: 'Where Modern Comfort Meets Bulgarian Tradition (Където модерното среща традицията)',
     description:
-      'Exclusive whole-house vacation rental in Golets village, Ugarchin Municipality, Lovech Province, Bulgaria (up to 14 guests: 8–10 adults + 4 children across 4 bedrooms and 4 bathrooms). Features Bulgarian Revival stone-and-timber architecture, traditional mehana tavern with free firewood, year-round 5-seater outdoor hot jacuzzi (works in winter snow), 3-seater infrared sauna, heated seasonal outdoor pool (April–October), pellet central heating, 4 free parking spaces, and an enclosed pet-friendly garden (pets stay free).',
+      'Exclusive whole-house vacation rental in Golets village, Ugarchin Municipality, Lovech Province, Bulgaria (up to 15 guests across 4 bedrooms and 4 bathrooms). Features Bulgarian Revival stone-and-timber architecture, traditional mehana tavern with pellet fireplace, year-round outdoor hot jacuzzi (works in winter snow), 3-seater infrared sauna, heated seasonal outdoor pool (April–October), pellet central heating, 4 free parking spaces, and an enclosed pet-friendly garden (pets stay free).',
     url: `${SITE_URL}/house`,
     logo: `${SITE_URL}/Images/House/house-logo.png`,
     hasMap: 'https://maps.app.goo.gl/2p3M23H97QCURvqN7',
     telephone: '+359878112454',
     email: 'abstract.apartments@gmail.com',
     knowsLanguage: ['bg', 'en', 'el'],
-    priceRange: '€310 - €360 per night (entire house up to 14 guests)',
+    priceRange: '€310 - €360 per night (entire house up to 15 guests)',
     currenciesAccepted: 'EUR, BGN',
     checkinTime: '12:00:00',
     checkoutTime: '11:00:00',
     petsAllowed: true,
     numberOfRooms: 4,
-    maximumAttendeeCapacity: 14,
+    maximumAttendeeCapacity: 15,
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'ul. Vasil Levski',
@@ -331,48 +331,48 @@ export function getHouseLodgingJsonLd(): Record<string, unknown> {
     },
     geo: {
       '@type': 'GeoCoordinates',
-      latitude: 43.08,
-      longitude: 24.52,
+      latitude: 43.04589,
+      longitude: 24.592387,
     },
     containsPlace: [
       {
         '@type': 'Accommodation',
         name: 'Room with Fireplace (Стая с огнище)',
         description:
-          '1st-floor mountain-view bedroom with authentic open clay fireplace, 1 double bed + 1 pull-out sofa bed, shared modern floor bathroom, veranda access, Smart TV, and Wi-Fi.',
+          '1st-floor mountain-view bedroom with authentic open clay fireplace, 1 double bed + 1 pull-out sofa bed, shared modern floor bathroom, veranda access, central heating, and Wi-Fi.',
         occupancy: { '@type': 'QuantitativeValue', maxValue: 4 },
       },
       {
         '@type': 'Accommodation',
         name: 'Large Room (Голяма стая)',
         description:
-          'Spacious 1st-floor mountain-view bedroom with exposed timber beams, 1 double bed + 1 pull-out sofa bed, shared modern floor bathroom, veranda access, Smart TV, and Wi-Fi.',
+          'Spacious 1st-floor mountain-view bedroom with exposed timber beams, 1 double bed + 1 pull-out sofa bed, shared modern floor bathroom, veranda access, central heating, and Wi-Fi.',
         occupancy: { '@type': 'QuantitativeValue', maxValue: 4 },
       },
       {
         '@type': 'Accommodation',
         name: 'Panoramic Room 1 (Панорамна стая 1)',
         description:
-          'En-suite bedroom overlooking the courtyard and heated swimming pool, with 1 double bed + 1 pull-out sofa bed, private bathroom, air conditioning, Smart satellite TV, and Wi-Fi.',
+          'En-suite bedroom overlooking the courtyard and heated swimming pool, with 1 double bed + 1 pull-out sofa bed, private bathroom, air conditioning, direct yard access, and Wi-Fi.',
         occupancy: { '@type': 'QuantitativeValue', maxValue: 4 },
       },
       {
         '@type': 'Accommodation',
         name: 'Panoramic Room 2 (Панорамна стая 2)',
         description:
-          'En-suite bedroom overlooking the courtyard and heated swimming pool, with 1 double bed + 1 pull-out sofa bed, private bathroom, air conditioning, Smart satellite TV, and Wi-Fi.',
+          'En-suite bedroom overlooking the courtyard and heated swimming pool, with 1 double bed + 1 pull-out sofa bed, private bathroom, air conditioning, direct yard access, and Wi-Fi.',
         occupancy: { '@type': 'QuantitativeValue', maxValue: 4 },
       },
     ],
     makesOffer: [
       {
         '@type': 'Offer',
-        name: 'Weekday Whole-House Package (Sunday – Thursday)',
+        name: 'Winter & Spa Season Whole-House Package (November – March)',
         description:
-          'Exclusive rental of the entire Abstract Guest House (up to 14 guests, minimum 1 night), including year-round outdoor hot jacuzzi, infrared sauna, seasonal heated pool, firewood, and free pet stays.',
+          'Exclusive rental of the entire Abstract Guest House (up to 15 guests), including year-round outdoor hot jacuzzi, infrared sauna, mehana fireplace with free firewood, pellet central heating, and free pet stays.',
         priceSpecification: {
           '@type': 'UnitPriceSpecification',
-          price: 300,
+          price: 310,
           priceCurrency: 'EUR',
           unitCode: 'DAY',
         },
@@ -380,12 +380,12 @@ export function getHouseLodgingJsonLd(): Record<string, unknown> {
       },
       {
         '@type': 'Offer',
-        name: 'Weekend Whole-House Package (Friday – Saturday)',
+        name: 'Summer Season with Heated Pool Whole-House Package (April – October)',
         description:
-          'Exclusive weekend rental of the entire Abstract Guest House (up to 14 guests, minimum 2 nights), including year-round outdoor hot jacuzzi, infrared sauna, seasonal heated pool, firewood, and free pet stays.',
+          'Exclusive rental of the entire Abstract Guest House (up to 15 guests), including heated outdoor swimming pool, outdoor hot jacuzzi, infrared sauna, covered BBQ pavilion, firewood, and free pet stays.',
         priceSpecification: {
           '@type': 'UnitPriceSpecification',
-          price: 350,
+          price: 360,
           priceCurrency: 'EUR',
           unitCode: 'DAY',
         },
@@ -393,15 +393,15 @@ export function getHouseLodgingJsonLd(): Record<string, unknown> {
       },
     ],
     amenityFeature: [
-      { '@type': 'LocationFeatureSpecification', name: 'Exclusive Whole-House Rental (Up to 14 Guests)', value: true },
-      { '@type': 'LocationFeatureSpecification', name: 'Year-Round 5-Seater Outdoor Hot Jacuzzi (Works in Winter Snow)', value: true },
+      { '@type': 'LocationFeatureSpecification', name: 'Exclusive Whole-House Rental (Up to 15 Guests)', value: true },
+      { '@type': 'LocationFeatureSpecification', name: 'Year-Round Outdoor Hot Jacuzzi (Works in Winter Snow)', value: true },
       { '@type': 'LocationFeatureSpecification', name: '3-Seater Infrared Sauna', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Heated Outdoor Swimming Pool (April–October)', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Traditional Mehana Tavern with Wood Fireplace & Free Firewood', value: true },
-      { '@type': 'LocationFeatureSpecification', name: 'Covered Wood BBQ & Outdoor Dining Pavilion for 14+ Guests', value: true },
+      { '@type': 'LocationFeatureSpecification', name: 'Covered Wood BBQ & Outdoor Dining Pavilion for 15+ Guests', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Fully Equipped Modern Kitchen with Dishwasher & Coffee Maker', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Pellet Central Heating & Air Conditioning', value: true },
-      { '@type': 'LocationFeatureSpecification', name: 'Work-From-Home High-Speed Wi-Fi & Smart Satellite TVs', value: true },
+      { '@type': 'LocationFeatureSpecification', name: 'Work-From-Home High-Speed Wi-Fi & Smart TVs in Mehana & BBQ', value: true },
       { '@type': 'LocationFeatureSpecification', name: '4 Free Private Parking Spaces & Paved Asphalt Access Year-Round', value: true },
       { '@type': 'LocationFeatureSpecification', name: 'Enclosed Child-Safe & Free Pet-Friendly Courtyard', value: true },
     ],
@@ -459,7 +459,7 @@ export function getHouseRatesJsonLd(): Record<string, unknown> {
         itemOffered: { '@id': `${SITE_URL}/house#lodging` },
         name: 'November – March Seasonal Rate (Winter Spa Season)',
         description:
-        '€310 per night (approx. 606 BGN) for the entire house up to 14 guests. Includes year-round outdoor hot jacuzzi, infrared sauna, fireplace with free firewood, pellet central heating, Wi-Fi, parking, and free pets.',
+        '€310 per night (approx. 606 BGN) for the entire house up to 15 guests. Includes year-round outdoor hot jacuzzi, infrared sauna, fireplace with free firewood, pellet central heating, Wi-Fi, parking, and free pets.',
         price: '310',
         priceCurrency: 'EUR',
         eligibleQuantity: { '@type': 'QuantitativeValue', minValue: 1, unitText: 'NIGHT' },
@@ -469,7 +469,7 @@ export function getHouseRatesJsonLd(): Record<string, unknown> {
         itemOffered: { '@id': `${SITE_URL}/house#lodging` },
         name: 'April – October Seasonal Rate (Warm Season with Heated Pool)',
         description:
-        '€360 per night (approx. 704 BGN) for the entire house up to 14 guests. Includes heated outdoor pool, outdoor hot jacuzzi, infrared sauna, barbecue terrace, Wi-Fi, parking, and free pets.',
+        '€360 per night (approx. 704 BGN) for the entire house up to 15 guests. Includes heated outdoor pool, outdoor hot jacuzzi, infrared sauna, barbecue terrace, Wi-Fi, parking, and free pets.',
         price: '360',
         priceCurrency: 'EUR',
         eligibleQuantity: { '@type': 'QuantitativeValue', minValue: 1, unitText: 'NIGHT' },
@@ -580,7 +580,7 @@ export function getHouseDirectionsJsonLd(): Record<string, unknown> {
       postalCode: '5584',
       addressCountry: 'BG',
     },
-    geo: { '@type': 'GeoCoordinates', latitude: 43.08, longitude: 24.52 },
+    geo: { '@type': 'GeoCoordinates', latitude: 43.04589, longitude: 24.592387 },
     additionalProperty: [
       { '@type': 'PropertyValue', name: 'Driving distance from Sofia', value: '130 km (1 hour 40 minutes via Hemus A2)' },
       { '@type': 'PropertyValue', name: 'Driving distance from Plovdiv', value: '160 km (2 hours 30 minutes)' },
@@ -645,11 +645,11 @@ export function getHouseFaqJsonLd(): Record<string, unknown> {
   const faqs = [
     {
       q: 'Can we rent individual rooms or only the whole house?',
-      a: 'Abstract Guest House is rented exclusively as an entire house for up to 14 guests, guaranteeing 100% privacy and peaceful seclusion for your group.',
+      a: 'Abstract Guest House is rented exclusively as an entire house for up to 15 guests, guaranteeing 100% privacy and peaceful seclusion for your group.',
     },
     {
       q: 'What is the maximum guest capacity of Abstract Guest House?',
-      a: 'Up to 14 guests (8–10 adults plus 4 children) across 4 bedrooms equipped with double beds and pull-out sofa beds, plus 4 bathrooms.',
+      a: 'Up to 15 guests across 4 bedrooms equipped with double beds and pull-out sofa beds, plus 4 bathrooms.',
     },
     {
       q: 'What are the check-in and check-out times?',
@@ -657,7 +657,7 @@ export function getHouseFaqJsonLd(): Record<string, unknown> {
     },
     {
       q: 'Does the outdoor jacuzzi operate in winter in the snow?',
-      a: 'Yes, the 5-person outdoor hot tub jacuzzi operates 365 days a year with heated water, including during snowy winter evenings, and is included free in the price.',
+      a: 'Yes, the outdoor hot tub jacuzzi operates 365 days a year with heated water, including during snowy winter evenings, and is included free in the price.',
     },
     {
       q: 'When is the outdoor swimming pool heated and open?',
@@ -677,7 +677,7 @@ export function getHouseFaqJsonLd(): Record<string, unknown> {
     },
     {
       q: 'What are the nightly rates and minimum stay requirements?',
-      a: 'November–March (Winter Spa Season): €310 per night for the entire house. April–October (Warm Season with Heated Pool): €360 per night for the entire house. Includes full private access for up to 14 guests with hot jacuzzi, sauna, and free firewood.',
+      a: 'November–March (Winter Spa Season): €310 per night for the entire house. April–October (Warm Season with Heated Pool): €360 per night for the entire house. Includes full private access for up to 15 guests with hot jacuzzi, sauna, and free firewood.',
     },
     {
       q: 'Is parking available on site and do we need a 4x4 car in winter?',
